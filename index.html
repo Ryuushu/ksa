@@ -4,6 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Kelapa Sejahtera Abadi | Eksportir Arang Premium Indonesia</title>
+    <link rel="icon" type="image/jpeg" href="logo.jpeg">
     <!-- Tailwind CSS via CDN -->
     <script src="https://cdn.tailwindcss.com"></script>
     <!-- Google Fonts: Inter & Playfair Display -->
@@ -65,7 +66,7 @@
                 <a href="#home" class="flex items-center space-x-3 group">
                     <img
   src="logo.jpeg"
-  alt="Fire Icon"
+  alt="Logo CV Kelapa Sejahtera Abadi"
   class="w-10 h-10 rounded-xl shadow-md shadow-amber-500/20 group-hover:scale-105 transition object-cover"
 />
                     <div>
@@ -79,8 +80,7 @@
                     <a href="#home" class="text-zinc-700 hover:text-amber-600 transition" data-i18n="nav_home">Beranda</a>
                     <a href="#about" class="text-zinc-700 hover:text-amber-600 transition" data-i18n="nav_about">Tentang Kami</a>
                     <a href="#products" class="text-zinc-700 hover:text-amber-600 transition" data-i18n="nav_products">Produk</a>
-                    <a href="#specifications" class="text-zinc-700 hover:text-amber-600 transition" data-i18n="nav_specs">Spesifikasi & Mutu</a>
-                    <a href="#logistics" class="text-zinc-700 hover:text-amber-600 transition" data-i18n="nav_logistics">Ekspor & Logistik</a>
+                    <a href="#logistics" class="text-zinc-700 hover:text-amber-600 transition" data-i18n="nav_logistics">Kemasan &amp; Ekspor</a>
                     <a href="#rfq" class="px-4 py-2.5 rounded-xl bg-amber-600 hover:bg-amber-700 text-white font-semibold transition shadow-sm shadow-amber-600/20" data-i18n="nav_quote">Minta Penawaran</a>
                 </nav>
 
@@ -105,8 +105,7 @@
             <a href="#home" class="mobile-link block px-3 py-2.5 rounded-xl text-base font-medium text-zinc-700 hover:bg-amber-50 hover:text-amber-700" data-i18n="nav_home">Beranda</a>
             <a href="#about" class="mobile-link block px-3 py-2.5 rounded-xl text-base font-medium text-zinc-700 hover:bg-amber-50 hover:text-amber-700" data-i18n="nav_about">Tentang Kami</a>
             <a href="#products" class="mobile-link block px-3 py-2.5 rounded-xl text-base font-medium text-zinc-700 hover:bg-amber-50 hover:text-amber-700" data-i18n="nav_products">Produk</a>
-            <a href="#specifications" class="mobile-link block px-3 py-2.5 rounded-xl text-base font-medium text-zinc-700 hover:bg-amber-50 hover:text-amber-700" data-i18n="nav_specs">Spesifikasi & Mutu</a>
-            <a href="#logistics" class="mobile-link block px-3 py-2.5 rounded-xl text-base font-medium text-zinc-700 hover:bg-amber-50 hover:text-amber-700" data-i18n="nav_logistics">Ekspor & Logistik</a>
+            <a href="#logistics" class="mobile-link block px-3 py-2.5 rounded-xl text-base font-medium text-zinc-700 hover:bg-amber-50 hover:text-amber-700" data-i18n="nav_logistics">Kemasan &amp; Ekspor</a>
             <a href="#rfq" class="mobile-link block px-3 py-3 mt-2 rounded-xl text-center font-bold bg-amber-600 text-white" data-i18n="nav_quote">Minta Penawaran</a>
         </div>
     </header>
@@ -271,9 +270,9 @@
             <!-- Category Filter Tabs -->
             <div class="flex flex-wrap justify-center gap-2 sm:gap-3 mb-12" id="product-filters">
                 <button onclick="filterProducts('all')" class="filter-btn active px-5 py-2.5 rounded-xl text-xs sm:text-sm font-bold bg-amber-600 text-white shadow-sm transition" data-filter="all" data-i18n="filter_all">Semua Produk</button>
-                <button onclick="filterProducts('shisha')" class="filter-btn px-5 py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-white text-zinc-700 border border-zinc-300 hover:border-amber-500 transition" data-filter="shisha" data-i18n="filter_shisha">White Meat</button>
-                <button onclick="filterProducts('bbq')" class="filter-btn px-5 py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-white text-zinc-700 border border-zinc-300 hover:border-amber-500 transition" data-filter="bbq" data-i18n="filter_bbq">Kelapa Butir</button>
-                <button onclick="filterProducts('hardwood')" class="filter-btn px-5 py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-white text-zinc-700 border border-zinc-300 hover:border-amber-500 transition" data-filter="hardwood" data-i18n="filter_hardwood">Arang Tempurung Kelapa</button>
+                <button onclick="filterProducts('whitemeat')" class="filter-btn px-5 py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-white text-zinc-700 border border-zinc-300 hover:border-amber-500 transition" data-filter="whitemeat" data-i18n="filter_whitemeat">White Meat</button>
+                <button onclick="filterProducts('kelapa')" class="filter-btn px-5 py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-white text-zinc-700 border border-zinc-300 hover:border-amber-500 transition" data-filter="kelapa" data-i18n="filter_kelapa">Kelapa Butir</button>
+                <button onclick="filterProducts('arang')" class="filter-btn px-5 py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-white text-zinc-700 border border-zinc-300 hover:border-amber-500 transition" data-filter="arang" data-i18n="filter_arang">Arang Tempurung Kelapa</button>
             </div>
 
             <!-- Product Cards Grid -->
@@ -642,16 +641,18 @@
                 <!-- Col 1: Brand -->
                 <div>
                     <a href="#home" class="flex items-center space-x-3 mb-4">
-                        <div class="w-9 h-9 rounded-xl bg-gradient-to-br from-amber-500 to-amber-700 flex items-center justify-center">
-                            <i class="fa-solid fa-fire text-white text-lg"></i>
-                        </div>
+                        <img
+                            src="logo.jpeg"
+                            alt="Logo CV Kelapa Sejahtera Abadi"
+                            class="w-9 h-9 rounded-xl shadow-md shadow-amber-500/20 object-cover"
+                        />
                         <div>
                             <span class="font-serif font-bold text-lg text-zinc-900 block leading-none">KELAPA</span>
                             <span class="text-[10px] font-bold tracking-[0.25em] text-amber-600 uppercase block mt-1">Sejahtera Abadi</span>
                         </div>
                     </a>
                     <p class="text-xs text-zinc-600 leading-relaxed mb-5" data-i18n="footer_about">
-                        Produsen dan eksportir terkemuka Indonesia untuk briket arang tempurung kelapa premium, briket BBQ, dan arang kayu keras berkelanjutan.
+                        Produsen dan eksportir Indonesia untuk kelapa butir pilihan, white meat (daging kelapa putih), dan arang tempurung kelapa berkualitas tinggi berstandar ekspor.
                     </p>
                     <div class="flex flex-wrap gap-2">
                         <span class="px-2.5 py-1 rounded-lg bg-stone-100 border border-zinc-200 text-[11px] font-semibold text-zinc-700">Sertifikat MSDS</span>
@@ -665,10 +666,9 @@
                     <h4 class="text-zinc-900 font-bold text-sm uppercase tracking-wider mb-4" data-i18n="footer_links">Navigasi Cepat</h4>
                     <ul class="space-y-2.5 text-xs text-zinc-600">
                         <li><a href="#home" class="hover:text-amber-600 transition" data-i18n="nav_home">Beranda</a></li>
-                        <li><a href="#about" class="hover:text-amber-600 transition" data-i18n="nav_about">Tentang Pabrik & Proses</a></li>
-                        <li><a href="#products" class="hover:text-amber-600 transition" data-i18n="nav_products">Katalog Produk</a></li>
-                        <li><a href="#specifications" class="hover:text-amber-600 transition" data-i18n="nav_specs">Matriks Spesifikasi Teknis</a></li>
-                        <li><a href="#logistics" class="hover:text-amber-600 transition" data-i18n="nav_logistics">Kapasitas Kontainer & OEM</a></li>
+                        <li><a href="#about" class="hover:text-amber-600 transition" data-i18n="nav_about">Tentang Kami</a></li>
+                        <li><a href="#products" class="hover:text-amber-600 transition" data-i18n="nav_products">Produk</a></li>
+                        <li><a href="#logistics" class="hover:text-amber-600 transition" data-i18n="nav_logistics">Kemasan &amp; Ekspor</a></li>
                         <li><a href="#rfq" class="hover:text-amber-600 transition" data-i18n="nav_quote">Minta Penawaran</a></li>
                     </ul>
                 </div>
@@ -677,11 +677,11 @@
                 <div>
                     <h4 class="text-zinc-900 font-bold text-sm uppercase tracking-wider mb-4" data-i18n="footer_prods">Produk Ekspor</h4>
                     <ul class="space-y-2.5 text-xs text-zinc-600">
-                        <li><a href="#products" class="hover:text-amber-600 transition">Briket Shisha Cube (25/26/27mm)</a></li>
-                        <li><a href="#products" class="hover:text-amber-600 transition">Arang Hookah Hexagonal & Flat</a></li>
-                        <li><a href="#products" class="hover:text-amber-600 transition">Briket Arang BBQ Bentuk Pillow</a></li>
-                        <li><a href="#products" class="hover:text-amber-600 transition">Arang Kayu Keras Asam & Halaban</a></li>
-                        <li><a href="#products" class="hover:text-amber-600 transition">Briket Serbuk Kayu Hexagonal</a></li>
+                        <li><a href="#products" onclick="filterProducts('arang')" class="hover:text-amber-600 transition" data-i18n="p3_name">Arang Tempurung Kelapa</a></li>
+                        <li><a href="#products" onclick="filterProducts('kelapa')" class="hover:text-amber-600 transition" data-i18n="p1_name">Kelapa Butir</a></li>
+                        <li><a href="#products" onclick="filterProducts('whitemeat')" class="hover:text-amber-600 transition" data-i18n="p2_name">White Meat (Daging Kelapa Putih)</a></li>
+                        <li><a href="#logistics" class="hover:text-amber-600 transition" data-i18n="pack_title">Kemasan OEM / Private Label</a></li>
+                        <li><a href="#logistics" class="hover:text-amber-600 transition">Kontainer 40ft High Cube (HC)</a></li>
                     </ul>
                 </div>
 
@@ -695,19 +695,19 @@
                         </li>
                         <li class="flex items-center space-x-2.5">
                             <i class="fa-solid fa-phone text-amber-600"></i>
-                            <span>+62 816-3200-500 (Meja Ekspor)</span>
+                            <a href="https://wa.me/628163200500" target="_blank" rel="noopener noreferrer" class="hover:text-amber-600 transition">+62 816-3200-500 (Meja Ekspor)</a>
                         </li>
                         <li class="flex items-center space-x-2.5">
                             <i class="fa-solid fa-envelope text-amber-600"></i>
-                            <span>export@nusantaraember.com</span>
+                            <a href="mailto:export@nusantaraember.com" class="hover:text-amber-600 transition">export@nusantaraember.com</a>
                         </li>
                     </ul>
                 </div>
             </div>
 
             <div class="pt-8 flex flex-col sm:flex-row justify-between items-center text-xs text-zinc-500 gap-4">
-                <p>&copy; 2026 CV Kelapa Sejahtera Abadi. Hak Cipta Dilindungi Undang-Undang.</p>
-                <p>Mengekspor Energi Alami Indonesia ke Dunia <span class="text-amber-600 mx-1">&bull;</span> Timur Tengah &bull; Eropa &bull; Amerika &bull; Asia</p>
+                <p data-i18n="footer_copy">&copy; 2026 CV Kelapa Sejahtera Abadi. Hak Cipta Dilindungi Undang-Undang.</p>
+                <p data-i18n="footer_regions">Mengekspor Produk Kelapa &amp; Arang Indonesia ke Dunia &bull; Timur Tengah &bull; Eropa &bull; Amerika &bull; Asia</p>
             </div>
         </div>
     </footer>
@@ -723,86 +723,53 @@
                 nav_home: "Beranda",
                 nav_about: "Tentang Kami",
                 nav_products: "Produk",
-                nav_specs: "Spesifikasi & Mutu",
-                nav_logistics: "Ekspor & Logistik",
+                nav_logistics: "Kemasan & Ekspor",
                 nav_quote: "Minta Penawaran",
                 hero_badge: "Pabrik Produsen Langsung & Eksportir Global",
-                hero_title: "Arang Premium Indonesia dengan Standar Performa Internasional",
-                hero_subtitle: "Memasok briket tempurung kelapa berkalori tinggi, briket BBQ, dan arang kayu keras alami untuk importir, lounge shisha, dan distributor horeca di Timur Tengah, Eropa, Amerika, dan Asia.",
+                hero_title: "Mengolah Sumber Daya Kelapa Indonesia Menjadi Produk Berkelas Dunia.",
+                hero_subtitle: "Menghadirkan produk turunan kelapa pilihan, mulai dari kelapa butir, white meat/daging putih kelapa, arang tempurung kelapa berkualitas tinggi yang diproses secara presisi untuk memenuhi kebutuhan pasar domestik dan global.",
                 hero_cta_quote: "Minta Penawaran / Sampel Gratis",
                 hero_cta_products: "Lihat Katalog Produk",
                 metric_1: "Kapasitas Produksi Bulanan",
                 metric_2: "Negara Tujuan Ekspor",
                 metric_3: "Biomassa Alami & Ramah Lingkungan",
                 metric_4: "Uji Lab & Sertifikat Ekspor",
-                about_badge_title: "Kebijakan Tanpa Penebangan Pohon",
-                about_badge_desc: "Briket kelapa kami diproduksi murni dari limbah tempurung kelapa tua pilihan dari Sulawesi & Jawa.",
-                about_eyebrow: "Tentang Kelapa Sejahtera Abadi",
+                about_badge_title: "Pemilihan Kelapa yang Terbaik",
+                about_badge_desc: "Kelapa kami 100% kelapa murni yang berkualitas tinggi dari seluruh daerah indonesia.",
+                about_eyebrow: "Tentang CV.Kelapa Sejahtera Abadi",
                 about_title: "Lebih dari Komoditas—Penghidupan Petani, Pekerja & Mitra.",
-                about_p1: "Berbasis di Jawa Timur, Indonesia, Kelapa Sejahtera Abadi adalah produsen dan eksportir terkemuka briket arang densitas tinggi serta arang kayu keras berkelanjutan. Kami bermitra langsung dengan koperasi petani kelapa di Sulawesi, Sumatra, dan Jawa.",
-                about_p2: "Setiap batch melewati verifikasi laboratorium ketat—menguji kadar air, kadar abu, volatile matter, dan uji jatuh (drop test)—untuk menjamin pembakaran tanpa asap, tanpa bau, tanpa percikan api, dan durasi bara yang tahan lama.",
-                about_feat1_t: "100% Bahan Baku Murni",
-                about_feat1_d: "Tanpa bahan kimia tambahan, tanpa filler, dan bebas sulfur.",
-                about_feat2_t: "Kustom OEM / Private Label",
-                about_feat2_d: "Bentuk briket, inner box, dan master karton sesuai merek Anda.",
-                proc_eyebrow: "Alur Jaminan Kualitas",
-                proc_title: "5 Tahap Proses Manufaktur Presisi",
-                step1_t: "Karbonisasi",
-                step1_d: "Pirolisis terkontrol pada tempurung/kayu keras pilihan dalam tungku minim oksigen untuk fixed carbon tinggi.",
-                step2_t: "Penghancuran & Mixing",
-                step2_d: "Penggilingan mesh halus dan pencampuran homogen dengan perekat tapioka alami food-grade.",
-                step3_t: "Pencetakan & Ekstrusi",
-                step3_d: "Ekstrusi hidrolik tekanan tinggi menjadi bentuk Cube, Hexagonal, Flat, atau Pillow untuk kepadatan maksimal.",
-                step4_t: "Pengeringan Oven",
-                step4_d: "Dehidrasi oven industri selama 48 jam untuk menurunkan kadar air di bawah 6% agar tidak retak.",
-                step5_t: "QC & Pengemasan",
-                step5_d: "Uji jatuh, verifikasi kadar abu, tempering, dan pengemasan ekspor kedap kelembapan.",
+                about_p1: "CV Kelapa Sejahtera Abadi adalah perusahaan yang bergerak di bidang pengolahan dan perdagangan produk turunan kelapa untuk pasar lokal maupun mancanegara. Berlokasi di wilayah penghasil kelapa yang subur, kami menjaga setiap tahap produksi mulai dari pemilihan bahan baku, pengolahan, hingga pengemasan akhir agar standar kualitas tetap konsisten di setiap pengiriman.",
+                about_p2: "Setiap batch melewati verifikasi laboratorium ketat—menguji kadar air, kadar abu, dan volatile matter—untuk menjamin pembakaran tanpa asap, tanpa bau, tanpa percikan api, dan durasi bara yang tahan lama.",
+                about_feat1_t: "100% Bahan Baku Pilihan",
+                about_feat1_d: "Dipanen langsung dari perkebunan kelapa terbaik di Indonesia.",
+                about_feat2_t: "Lokal & Internasional",
+                about_feat2_d: "Jaringan distribusi siap melayani pengiriman ke seluruh dunia.",
                 prod_eyebrow: "Jajaran Produk Ekspor",
                 prod_title: "Varian Arang Berkualitas untuk Setiap Industri",
                 prod_subtitle: "Filter berdasarkan kategori untuk melihat spesifikasi teknis, dimensi standar, dan opsi kemasan OEM.",
                 filter_all: "Semua Produk",
-                filter_shisha: "Briket Shisha / Hookah",
-                filter_bbq: "Briket BBQ",
-                filter_hardwood: "Arang Kayu Keras (Lump)",
-                filter_sawdust: "Briket Serbuk Kayu",
-                p1_name: "Briket Tempurung Kelapa (Shisha)",
-                p1_shape: "Bentuk: Cube (25/26/27mm), Hexagonal, Flat",
-                p1_desc: "Abu putih sangat rendah, tanpa bau, dan bebas percikan api khusus untuk lounge shisha premium.",
-                p2_name: "Briket Arang BBQ",
-                p2_shape: "Bentuk: Pillow (Bantal), Hexagonal Berlubang",
-                p2_desc: "Radiasi panas tinggi dan stabil untuk restoran steakhouse, katering, dan kemasan ritel BBQ.",
-                p3_name: "Arang Kayu Keras (Lump Charcoal)",
-                p3_shape: "Jenis Kayu: Asam (Tamarind), Halaban, Bakau",
-                p3_desc: "Bongkahan kayu keras alami padat yang cepat menyala dengan aroma panggangan autentik.",
-                p4_name: "Briket Serbuk Kayu (Sawdust)",
-                p4_shape: "Bentuk: Batang Hexagonal Berlubang Tengah",
-                p4_desc: "Briket kayu padat tipe Binchotan ideal untuk Yakitori Jepang, Korean BBQ, dan panggangan Timur Tengah.",
-                spec_ash: "Kadar Abu:",
-                spec_moist: "Kadar Air:",
-                spec_cal: "Nilai Kalori:",
-                spec_burn: "Durasi Bakar:",
+                filter_whitemeat: "White Meat",
+                filter_kelapa: "Kelapa Butir",
+                filter_arang: "Arang Tempurung Kelapa",
+                p1_name: "Kelapa Butir",
+                p1_desc: "Kelapa tua pilihan dengan daging buah tebal, kadar air optimal, dan ukuran seragam untuk kebutuhan industri maupun distribusi pasar.",
+                p2_name: "White Meat (Daging Kelapa Putih)",
+                p2_desc: "Daging kelapa putih segar dan murni yang diproses secara higienis untuk mendukung berbagai kebutuhan pengolahan pangan dan komoditas turunan kelapa.",
+                p3_name: "Arang Tempurung Kelapa",
+                p3_desc: "Arang alami berbahan dasar tempurung kelapa pilihan dengan pembakaran stabil, panas optimal, dan kualitas yang terjaga untuk kebutuhan pasar dalam dan luar negeri.",
                 btn_inquire: "Tanyakan Produk",
-                spec_eyebrow: "Matriks Verifikasi Lab",
-                spec_title: "Perbandingan Spesifikasi Teknis",
-                th_param: "Parameter",
-                td_raw: "Bahan Baku",
-                td_ash: "Kadar Abu (Ash Content)",
-                td_moist: "Kadar Air (Moisture)",
-                td_cal: "Nilai Kalori",
                 log_eyebrow: "Pengiriman Global & Kemasan OEM",
-                log_title: "Opsi Kemasan & Kapasitas Muat Kontainer",
+                log_title: "Standar Kemasan & Pengiriman Ekspor",
                 pack_title: "Kemasan OEM / Private Label",
-                pack_desc: "Kustomisasi penuh untuk pemilik merek ritel dan distributor dengan perlindungan anti-lembap:",
-                pack_li1: "Plastik Dalam + Inner Box Full-Color (1kg / 2kg / 5kg)",
-                pack_li2: "Master Karton 5-Ply Tahan Tekan (10kg / 12kg / 20kg)",
-                pack_li3: "Karung Woven PP / Kraft Paper (10kg / 15kg / 20kg) untuk BBQ & Lump",
-                c20_sub: "Ideal untuk pesanan komersial perdana dan distribusi regional.",
-                c40_sub: "Efisiensi volume maksimal untuk importir besar & distributor utama.",
-                c_briq: "Briket (Karton):",
-                c_lump: "Arang Kayu (Karung):",
-                c_lead: "Waktu Produksi:",
-                c20_doc: "Dilengkapi SHT (Self-Heating Test), MSDS, COA, COO & Bill of Lading.",
-                c40_doc: "Mendukung inspeksi pra-pengapalan SGS / Intertek / Sucofindo.",
+                pack_desc: "Kustomisasi penuh untuk pemilik merek ritel, importir, dan distributor dengan perlindungan anti-lembap berlapis:",
+                pack_li1: "Inner Box Full-Color: Plastik dalam segel rapat + kotak ritel ukuran 1kg / 2kg / 5kg.",
+                pack_li2: "Master Karton 5-Ply: Kardus tebal tahan tekan dan tumpukan kontainer (10kg / 12kg / 20kg).",
+                pack_li3: "Karung Woven PP / Kraft: Kemasan curah berat (10kg / 15kg / 20kg) untuk komoditas arang & turunan kelapa.",
+                c40_sub: "Standar pengiriman kontainer penuh (FCL) dengan volume maksimal untuk menekan biaya ongkos kirim per ton ke pelabuhan tujuan Anda.",
+                c_briq: "Muatan Kemasan Karton",
+                c_lump: "Muatan Kemasan Karung",
+                c_lead: "Waktu Produksi",
+                c40_doc: "Dilengkapi COA, MSDS, SHT (Self-Heating Test), COO, Bill of Lading, serta mendukung inspeksi pra-pengapalan SGS / Intertek / Sucofindo.",
                 rfq_eyebrow: "Meja Layanan Ekspor Langsung",
                 rfq_title: "Minta Penawaran Harga FOB / CIF atau Kotak Sampel",
                 rfq_desc: "Lengkapi formulir spesifikasi di samping untuk menerima Proforma Quotation resmi dalam 12 jam kerja. Butuh harga cepat atau pengiriman sampel via DHL? Hubungi Manajer Ekspor kami via WhatsApp.",
@@ -825,98 +792,67 @@
                 rfq_ok_title: "Format Pesanan WhatsApp Siap!",
                 btn_wa_open: "Buka WhatsApp kembali",
                 btn_reset_rfq: "Buat pesanan lainnya",
-                footer_about: "Produsen dan eksportir terkemuka Indonesia untuk briket arang tempurung kelapa premium, briket BBQ, dan arang kayu keras berkelanjutan.",
+                footer_about: "Produsen dan eksportir Indonesia untuk kelapa butir pilihan, white meat (daging kelapa putih), dan arang tempurung kelapa berkualitas tinggi berstandar ekspor.",
                 footer_links: "Navigasi Cepat",
                 footer_prods: "Produk Ekspor",
-                footer_contact: "Kantor Ekspor Indonesia"
+                footer_contact: "Kantor Ekspor Indonesia",
+                footer_copy: "© 2026 CV Kelapa Sejahtera Abadi. Hak Cipta Dilindungi Undang-Undang.",
+                footer_regions: "Mengekspor Produk Kelapa & Arang Indonesia ke Dunia • Timur Tengah • Eropa • Amerika • Asia"
             },
             en: {
                 top_cert: "SGS, MSDS & SHT Certified Exporter",
                 top_port: "FOB Tanjung Perak (Surabaya) & Tanjung Priok (Jakarta)",
-                top_capacity: "500+ MT Monthly Capacity",
+                top_capacity: "200+ MT Monthly Capacity",
                 nav_home: "Home",
                 nav_about: "About Us",
                 nav_products: "Products",
-                nav_specs: "Specs & Quality",
-                nav_logistics: "Export & Logistics",
+                nav_logistics: "Packaging & Export",
                 nav_quote: "Request Quote",
                 hero_badge: "Direct Factory Manufacturer & Global Exporter",
-                hero_title: "Premium Indonesian Charcoal Engineered for Global Performance",
-                hero_subtitle: "Supplying high-calorific coconut shell briquettes, BBQ charcoal, and natural hardwood lump charcoal to wholesalers, shisha lounges, and hospitality distributors across the Middle East, Europe, USA, and Asia.",
+                hero_title: "Crafting Indonesian Coconut Resources into World-Class Products.",
+                hero_subtitle: "Delivering selected coconut derivatives — from whole mature coconuts and fresh white coconut meat to precision-processed coconut shell charcoal built for domestic and global markets.",
                 hero_cta_quote: "Request a Quote / Free Sample",
                 hero_cta_products: "Explore Product Catalog",
                 metric_1: "Monthly Production Capacity",
                 metric_2: "Export Destination Countries",
                 metric_3: "Natural & Eco-Friendly Biomass",
                 metric_4: "Lab Tested & Export Certified",
-                about_badge_title: "Zero Tree-Cutting Policy",
-                about_badge_desc: "Our coconut briquettes are crafted strictly from upcycled mature coconut shells sourced from Sulawesi & Java.",
+                about_badge_title: "Finest Coconut Selection",
+                about_badge_desc: "Our coconuts are 100% pure, high-grade harvests sourced across Indonesia's coconut-producing regions.",
                 about_eyebrow: "About CV.Kelapa Sejahtera Abadi",
                 about_title: "More Than a Commodity—Sustaining Farmers, Workers & Partners.",
-                about_p1: "Headquartered in East Java, Indonesia, Kelapa Sejahtera Abadi is a premier manufacturer and exporter of high-density charcoal briquettes and sustainable hardwood lump charcoal. Leveraging Indonesia's abundant tropical biomass, we maintain direct partnerships with coconut farming cooperatives across Sulawesi, Sumatra, and Java.",
-                about_p2: "Every batch undergoes strict laboratory verification—testing moisture, ash content, volatile matter, and drop-test durability—ensuring odorless, smokeless, spark-free ignition and consistent burn times demanded by premium global brands.",
-                about_feat1_t: "100% Pure Raw Material",
-                about_feat1_d: "No chemical additives, no fillers, and zero sulfur.",
-                about_feat2_t: "Custom OEM / Private Label",
-                about_feat2_d: "Tailored briquette shapes, inner boxes, and master cartons.",
-                proc_eyebrow: "Quality Assurance Workflow",
-                proc_title: "5-Stage Precision Manufacturing Process",
-                step1_t: "Carbonization",
-                step1_d: "Controlled pyrolysis of selected mature shells/hardwood in low-oxygen kilns for high fixed carbon.",
-                step2_t: "Crushing & Mixing",
-                step2_d: "Fine mesh grinding and homogenous blending with natural food-grade tapioca binder.",
-                step3_t: "Molding & Extrusion",
-                step3_d: "High-pressure hydraulic extrusion into Cube, Hexagonal, Flat, or Pillow shapes for maximum density.",
-                step4_t: "Oven Drying",
-                step4_d: "48-hour industrial oven dehydration reducing moisture below 6% to prevent cracking.",
-                step5_t: "QC & Packaging",
-                step5_d: "Drop tests, ash verification, tempering, and moisture-sealed export packaging.",
+                about_p1: "CV Kelapa Sejahtera Abadi specializes in processing and trading coconut-derived products for both domestic and international markets. Located within fertile coconut-growing regions, we control every stage from raw material selection and processing to final export packaging for consistent quality in every shipment.",
+                about_p2: "Every batch undergoes strict laboratory verification—testing moisture, ash content, and volatile matter—ensuring smokeless, odorless, spark-free combustion and long-lasting ember performance.",
+                about_feat1_t: "100% Selected Raw Material",
+                about_feat1_d: "Harvested directly from Indonesia's finest coconut plantations.",
+                about_feat2_t: "Local & International",
+                about_feat2_d: "Distribution network ready to serve shipments worldwide.",
                 prod_eyebrow: "Export Product Lineup",
-                prod_title: "Engineered Charcoal Grades for Every Industry",
-                prod_subtitle: "Filter by category to inspect technical metrics, standard dimensions, and custom OEM capabilities.",
+                prod_title: "Selected Coconut & Charcoal Grades for Every Industry",
+                prod_subtitle: "Filter by category to explore our export products, technical attributes, and OEM packaging options.",
                 filter_all: "All Products",
-                filter_shisha: "Shisha / Hookah Briquettes",
-                filter_bbq: "BBQ Briquettes",
-                filter_hardwood: "Hardwood Lump Charcoal",
-                filter_sawdust: "Sawdust Briquettes",
-                p1_name: "Coconut Shell Briquettes (Shisha)",
-                p1_shape: "Shapes: Cube (25/26/27mm), Hexagonal, Flat",
-                p1_desc: "Ultra-low white ash, zero odor, and spark-free ignition designed for premium hookah lounges.",
-                p2_name: "BBQ Charcoal Briquettes",
-                p2_shape: "Shapes: Pillow, Hexagonal Hollow",
-                p2_desc: "Steady high-heat radiation for commercial steakhouses, restaurants, and retail grilling bags.",
-                p3_name: "Hardwood Lump Charcoal",
-                p3_shape: "Species: Tamarind, Halaban, Mangrove",
-                p3_desc: "Dense, fast-lighting natural wood lumps delivering authentic smoky aroma and extreme searing heat.",
-                p4_name: "Sawdust Charcoal Briquettes",
-                p4_shape: "Shape: Hexagonal Log with Center Hole",
-                p4_desc: "High-density hardwood sawdust logs ideal for Japanese Yakitori, Korean BBQ, and Middle East grills.",
-                spec_ash: "Ash Content:",
-                spec_moist: "Moisture:",
-                spec_cal: "Calorific Value:",
-                spec_burn: "Burning Time:",
+                filter_whitemeat: "White Meat",
+                filter_kelapa: "Whole Coconut",
+                filter_arang: "Coconut Shell Charcoal",
+                p1_name: "Whole Coconut (Kelapa Butir)",
+                p1_desc: "Selected mature coconuts with thick meat, optimal moisture, and uniform sizing for industrial processing and market distribution.",
+                p2_name: "White Meat (Fresh Coconut Flesh)",
+                p2_desc: "Pure, fresh white coconut meat processed under hygienic standards to support food manufacturing and value-added coconut derivatives.",
+                p3_name: "Coconut Shell Charcoal",
+                p3_desc: "Natural charcoal crafted from selected coconut shells offering steady combustion, high heat output, and reliable quality for domestic and global buyers.",
                 btn_inquire: "Inquire Product",
-                spec_eyebrow: "Lab Verification Matrix",
-                spec_title: "Technical Specifications Comparison",
-                th_param: "Parameter",
-                td_raw: "Raw Material",
-                td_ash: "Ash Content",
-                td_moist: "Moisture Level",
-                td_cal: "Calorific Value",
                 log_eyebrow: "Global Freight & OEM Packaging",
-                log_title: "Packaging Options & Container Loading Capacity",
+                log_title: "Export Packaging & Shipping Standards",
                 pack_title: "OEM / Private Label Packaging",
-                pack_desc: "Full customization for retail brands and wholesale distributors with moisture-barrier protection:",
-                pack_li1: "Inner Plastic Bag + Full-Color Inner Box (1kg / 2kg / 5kg)",
-                pack_li2: "Heavy-Duty 5-Ply Master Carton (10kg / 12kg / 20kg)",
-                pack_li3: "PP Woven / Kraft Paper Bags (10kg / 15kg / 20kg) for BBQ & Lump",
-                c20_sub: "Ideal for initial commercial orders and regional distribution.",
-                c40_sub: "Maximum volume efficiency for bulk importers & master distributors.",
-                c_briq: "Briquettes (Boxed):",
-                c_lump: "Hardwood Lump (Bags):",
-                c_lead: "Lead Time:",
-                c20_doc: "Includes SHT (Self-Heating Test), MSDS, COA, COO & Bill of Lading.",
-                c40_doc: "Pre-shipment SGS / Intertek / Sucofindo inspection supported.",
+                pack_desc: "Full customization for retail brands, importers, and wholesale distributors with multi-layer moisture protection:",
+                pack_li1: "Full-Color Inner Box: Sealed inner polybag + 1kg / 2kg / 5kg retail boxes.",
+                pack_li2: "5-Ply Master Carton: Heavy-duty cartons engineered for container stacking (10kg / 12kg / 20kg).",
+                pack_li3: "PP Woven / Kraft Bags: Heavy bulk sacks (10kg / 15kg / 20kg) for charcoal and coconut commodities.",
+                c40_sub: "Full Container Load (FCL) standard engineered to maximize payload volume and lower per-ton freight cost to your destination port.",
+                c_briq: "Carton Box Payload",
+                c_lump: "Woven Bag Payload",
+                c_lead: "Production Lead Time",
+                c40_doc: "Includes COA, MSDS, SHT (Self-Heating Test), COO, Bill of Lading, and supports pre-shipment SGS / Intertek / Sucofindo inspection.",
                 rfq_eyebrow: "Direct Factory Desk",
                 rfq_title: "Request a FOB / CIF Quotation or Sample Box",
                 rfq_desc: "Complete the inquiry specification form to receive an official Proforma Quotation within 12 business hours. Need urgent pricing or DHL sample dispatch? Connect directly with our Export Manager via WhatsApp.",
@@ -939,10 +875,12 @@
                 rfq_ok_title: "WhatsApp Order Ready!",
                 btn_wa_open: "Open WhatsApp again",
                 btn_reset_rfq: "Create another inquiry",
-                footer_about: "Leading Indonesian manufacturer and global exporter of premium coconut shell charcoal briquettes, BBQ briquettes, and sustainable hardwood lump charcoal.",
+                footer_about: "Leading Indonesian producer and exporter of selected whole coconuts, fresh white coconut meat, and high-grade coconut shell charcoal.",
                 footer_links: "Quick Navigation",
-                footer_prods: "Export Grades",
-                footer_contact: "Indonesia Export Office"
+                footer_prods: "Export Products",
+                footer_contact: "Indonesia Export Office",
+                footer_copy: "© 2026 CV Kelapa Sejahtera Abadi. All Rights Reserved.",
+                footer_regions: "Exporting Indonesian Coconut & Charcoal Products Worldwide • Middle East • Europe • Americas • Asia"
             }
         };
 
