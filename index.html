@@ -334,7 +334,7 @@
 
         <!-- CTA Utama Sangat Kontras -->
         <div class="px-7 pb-7 bg-white">
-            <button onclick="inquireProduct('Arang Tempurung Kelapa (Best Value)')" class="w-full py-4 rounded-xl bg-gradient-to-r from-amber-600 to-orange-600 hover:from-amber-500 hover:to-orange-500 text-white shadow-lg shadow-amber-600/35 font-extrabold text-xs uppercase tracking-widest transition transform hover:-translate-y-0.5 flex items-center justify-center space-x-2">
+            <button onclick="inquireProduct('Arang Tempurung Kelapa')" class="w-full py-4 rounded-xl bg-gradient-to-r from-amber-600 to-orange-600 hover:from-amber-500 hover:to-orange-500 text-white shadow-lg shadow-amber-600/35 font-extrabold text-xs uppercase tracking-widest transition transform hover:-translate-y-0.5 flex items-center justify-center space-x-2">
                 <span data-i18n="btn_inquire">Minta Penawaran Sekarang</span>
                 <i class="fa-solid fa-arrow-up-right-from-square"></i>
             </button>
@@ -482,7 +482,7 @@
                         </p>
 
                         <!-- Direct WhatsApp Quick Action -->
-                        <a href="https://wa.me/6281234567890?text=Halo%20Nusantara%20Ember%20Global%2C%20saya%20ingin%20meminta%20penawaran%20ekspor%20arang." 
+                        <a href="https://wa.me/6281234567890?text=Halo%20CV.%20Kelapa%20Sejahtera%20Abadi%2C%20saya%20ingin%20meminta%20penawaran%20produk." 
                            target="_blank" rel="noopener noreferrer"
                            class="w-full sm:w-auto inline-flex items-center justify-center space-x-3 px-6 py-4 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-sm shadow-lg shadow-emerald-600/20 transition mb-8">
                             <i class="fa-brands fa-whatsapp text-2xl"></i>
@@ -549,15 +549,14 @@
                                 <div>
                                     <label class="block text-xs font-bold uppercase tracking-wider text-zinc-700 mb-2" data-i18n="lbl_product">Jenis Produk *</label>
                                     <select id="buyer-product" class="w-full px-4 py-3 rounded-xl bg-white border border-zinc-300 text-zinc-900 text-sm focus:outline-none focus:border-amber-600 focus:ring-2 focus:ring-amber-500/20 transition">
-                                        <option value="Briket Tempurung Kelapa (Shisha/Hookah)">Briket Tempurung Kelapa (Shisha/Hookah)</option>
-                                        <option value="Briket Arang BBQ (Pillow/Hexagonal)">Briket Arang BBQ (Pillow/Hexagonal)</option>
-                                        <option value="Arang Kayu Keras (Tamarind/Halaban/Bakau)">Arang Kayu Keras (Tamarind/Halaban/Bakau)</option>
-                                        <option value="Briket Serbuk Kayu (Batang Hexagonal)">Briket Serbuk Kayu (Batang Hexagonal)</option>
+                                        <option value="Arang Tempurung Kelapa">Arang Tempurung Kelapa</option>
+                                        <option value="Kelapa Butir">Kelapa Butir</option>
+                                        <option value="White Meat (Daging Kelapa Putih)">White Meat (Daging Kelapa Putih)</option>
                                     </select>
                                 </div>
                                 <div>
                                     <label class="block text-xs font-bold uppercase tracking-wider text-zinc-700 mb-2" data-i18n="lbl_shape">Spesifikasi Bentuk / Ukuran</label>
-                                    <input type="text" id="buyer-shape" placeholder="Contoh: Cube 25x25x25mm / Hexagonal / Lump 5-15cm" 
+                                    <input type="text" id="buyer-shape" placeholder="Contoh: Cube 25x25x25mm / Kelapa Tua / Segar" 
                                            class="w-full px-4 py-3 rounded-xl bg-white border border-zinc-300 text-zinc-900 placeholder-zinc-400 text-sm focus:outline-none focus:border-amber-600 focus:ring-2 focus:ring-amber-500/20 transition">
                                 </div>
                             </div>
@@ -565,13 +564,18 @@
                             <div class="grid sm:grid-cols-3 gap-5">
                                 <div>
                                     <label class="block text-xs font-bold uppercase tracking-wider text-zinc-700 mb-2" data-i18n="lbl_qty">Estimasi Kuantitas *</label>
-                                    <select id="buyer-qty" class="w-full px-4 py-3 rounded-xl bg-white border border-zinc-300 text-zinc-900 text-sm focus:outline-none focus:border-amber-600 focus:ring-2 focus:ring-amber-500/20 transition">
+                                    <select id="buyer-qty" onchange="toggleCustomQty()" class="w-full px-4 py-3 rounded-xl bg-white border border-zinc-300 text-zinc-900 text-sm focus:outline-none focus:border-amber-600 focus:ring-2 focus:ring-amber-500/20 transition">
                                         <option value="Kotak Sampel (2-5 kg via DHL)">Kotak Sampel (2–5 kg)</option>
                                         <option value="1 x 20ft FCL (~18 Ton)">1 x 20ft FCL (~18 Ton)</option>
                                         <option value="1 x 40ft HC (~26 Ton)">1 x 40ft HC (~26 Ton)</option>
                                         <option value="2 - 5 Kontainer / Bulan">2 – 5 Kontainer / Bln</option>
                                         <option value="5+ Kontainer / Bulan">5+ Kontainer / Bln</option>
+                                        <option value="custom" data-i18n="qty_custom_opt">Custom (Isi Sendiri)</option>
                                     </select>
+                                    <div id="buyer-qty-custom-wrap" class="hidden mt-2.5">
+                                        <input type="text" id="buyer-qty-custom" placeholder="Contoh: 500 kg / 10 Ton"
+                                               class="w-full px-4 py-2.5 rounded-xl bg-amber-50/40 border border-amber-300 text-zinc-900 placeholder-zinc-400 text-sm focus:outline-none focus:border-amber-600 focus:ring-2 focus:ring-amber-500/20 transition">
+                                    </div>
                                 </div>
                                 <div>
                                     <label class="block text-xs font-bold uppercase tracking-wider text-zinc-700 mb-2" data-i18n="lbl_country">Negara / Pelabuhan Tujuan *</label>
@@ -583,7 +587,7 @@
                                     <select id="buyer-oem" class="w-full px-4 py-3 rounded-xl bg-white border border-zinc-300 text-zinc-900 text-sm focus:outline-none focus:border-amber-600 focus:ring-2 focus:ring-amber-500/20 transition">
                                         <option value="OEM Private Label (Cetak Merek Sendiri)">OEM Private Label</option>
                                         <option value="Master Box Polos (10kg/12kg)">Master Box Polos</option>
-                                        <option value="Merek Pabrik (Nusantara Ember)">Merek Pabrik</option>
+                                        <option value="Merek Pabrik (CV. Kelapa Sejahtera Abadi)">Merek Pabrik</option>
                                     </select>
                                 </div>
                             </div>
@@ -600,13 +604,9 @@
                                 <span id="form-error-text">Mohon lengkapi semua kolom wajib yang bertanda (*).</span>
                             </div>
 
-                            <div class="flex flex-col sm:flex-row gap-3 pt-2">
-                                <button type="submit" class="flex-1 py-4 px-6 rounded-xl bg-amber-600 hover:bg-amber-700 text-white font-bold text-sm uppercase tracking-wider shadow-lg shadow-amber-600/20 transition flex items-center justify-center space-x-2">
-                                    <i class="fa-solid fa-paper-plane"></i>
-                                    <span data-i18n="btn_submit_rfq">Kirim Permintaan Penawaran (RFQ)</span>
-                                </button>
-                                <button type="button" onclick="sendRFQToWhatsApp()" class="py-4 px-6 rounded-xl bg-emerald-50 hover:bg-emerald-600 text-emerald-800 hover:text-white font-bold text-sm border border-emerald-300 hover:border-emerald-600 transition flex items-center justify-center space-x-2">
-                                    <i class="fa-brands fa-whatsapp text-lg"></i>
+                            <div class="pt-2">
+                                <button type="submit" class="w-full py-4 px-6 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-sm uppercase tracking-wider shadow-lg shadow-emerald-600/20 transition flex items-center justify-center space-x-2.5">
+                                    <i class="fa-brands fa-whatsapp text-xl"></i>
                                     <span data-i18n="btn_send_wa">Kirim via WhatsApp</span>
                                 </button>
                             </div>
@@ -619,9 +619,12 @@
                                     <i class="fa-solid fa-check text-xl"></i>
                                 </div>
                                 <div>
-                                    <h4 class="font-bold text-base text-emerald-950 mb-1" data-i18n="rfq_ok_title">Permintaan Penawaran Berhasil Dicatat!</h4>
+                                    <h4 class="font-bold text-base text-emerald-950 mb-1" data-i18n="rfq_ok_title">Format Pesanan WhatsApp Siap!</h4>
                                     <p class="text-xs text-emerald-800 leading-relaxed mb-3" id="rfq-summary-text"></p>
-                                    <button onclick="resetRFQForm()" class="text-xs font-bold text-amber-700 hover:underline" data-i18n="btn_reset_rfq">Kirim permintaan penawaran lainnya</button>
+                                    <div class="flex flex-wrap items-center gap-4">
+                                        <a id="rfq-wa-fallback" href="#" target="_blank" rel="noopener noreferrer" class="text-xs font-bold text-emerald-700 hover:underline" data-i18n="btn_wa_open">Buka WhatsApp kembali</a>
+                                        <button type="button" onclick="resetRFQForm()" class="text-xs font-bold text-amber-700 hover:underline" data-i18n="btn_reset_rfq">Buat pesanan lainnya</button>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -817,10 +820,11 @@
                 lbl_country: "Negara / Pelabuhan Tujuan *",
                 lbl_oem: "Kebutuhan Kemasan OEM",
                 lbl_notes: "Catatan Teknis Tambahan / Incoterms (FOB / CIF)",
-                btn_submit_rfq: "Kirim Permintaan Penawaran (RFQ)",
+                qty_custom_opt: "Custom (Isi Sendiri)",
                 btn_send_wa: "Kirim via WhatsApp",
-                rfq_ok_title: "Permintaan Penawaran Berhasil Dicatat!",
-                btn_reset_rfq: "Kirim permintaan penawaran lainnya",
+                rfq_ok_title: "Format Pesanan WhatsApp Siap!",
+                btn_wa_open: "Buka WhatsApp kembali",
+                btn_reset_rfq: "Buat pesanan lainnya",
                 footer_about: "Produsen dan eksportir terkemuka Indonesia untuk briket arang tempurung kelapa premium, briket BBQ, dan arang kayu keras berkelanjutan.",
                 footer_links: "Navigasi Cepat",
                 footer_prods: "Produk Ekspor",
@@ -930,10 +934,11 @@
                 lbl_country: "Destination Country / Port *",
                 lbl_oem: "OEM Packaging",
                 lbl_notes: "Additional Technical Notes / Incoterms (FOB / CIF)",
-                btn_submit_rfq: "Submit Official RFQ",
+                qty_custom_opt: "Custom (Enter Manually)",
                 btn_send_wa: "Send via WhatsApp",
-                rfq_ok_title: "Quotation Request Logged Successfully!",
-                btn_reset_rfq: "Submit another inquiry",
+                rfq_ok_title: "WhatsApp Order Ready!",
+                btn_wa_open: "Open WhatsApp again",
+                btn_reset_rfq: "Create another inquiry",
                 footer_about: "Leading Indonesian manufacturer and global exporter of premium coconut shell charcoal briquettes, BBQ briquettes, and sustainable hardwood lump charcoal.",
                 footer_links: "Quick Navigation",
                 footer_prods: "Export Grades",
@@ -1011,12 +1016,34 @@
             selectEl.focus();
         }
 
-        // 5. RFQ Form Validation & Submission Simulation
+        // 5. Custom Quantity Toggle & WhatsApp RFQ Submission
         const rfqForm = document.getElementById('rfq-form');
         const formError = document.getElementById('form-error');
         const formErrorText = document.getElementById('form-error-text');
         const rfqSuccess = document.getElementById('rfq-success');
         const rfqSummaryText = document.getElementById('rfq-summary-text');
+        const rfqWaFallback = document.getElementById('rfq-wa-fallback');
+        const qtySelect = document.getElementById('buyer-qty');
+        const qtyCustomWrap = document.getElementById('buyer-qty-custom-wrap');
+        const qtyCustomInput = document.getElementById('buyer-qty-custom');
+
+        function toggleCustomQty() {
+            if (qtySelect.value === 'custom') {
+                qtyCustomWrap.classList.remove('hidden');
+                qtyCustomInput.setAttribute('required', 'required');
+                qtyCustomInput.focus();
+            } else {
+                qtyCustomWrap.classList.add('hidden');
+                qtyCustomInput.removeAttribute('required');
+            }
+        }
+
+        function getSelectedQuantity() {
+            if (qtySelect.value === 'custom') {
+                return qtyCustomInput.value.trim();
+            }
+            return qtySelect.value;
+        }
 
         function validateRFQ() {
             const name = document.getElementById('buyer-name').value.trim();
@@ -1024,12 +1051,22 @@
             const email = document.getElementById('buyer-email').value.trim();
             const phone = document.getElementById('buyer-phone').value.trim();
             const country = document.getElementById('buyer-country').value.trim();
+            const customQty = qtyCustomInput.value.trim();
 
             if (!name || !company || !email || !phone || !country) {
-                formErrorText.textContent = currentLang === 'en' 
-                    ? "Please complete all mandatory fields marked with (*)." 
+                formErrorText.textContent = currentLang === 'en'
+                    ? "Please complete all mandatory fields marked with (*)."
                     : "Mohon lengkapi semua kolom wajib yang bertanda (*).";
                 formError.classList.remove('hidden');
+                return false;
+            }
+
+            if (qtySelect.value === 'custom' && !customQty) {
+                formErrorText.textContent = currentLang === 'en'
+                    ? "Please enter your custom quantity."
+                    : "Mohon isi estimasi kuantitas custom Anda.";
+                formError.classList.remove('hidden');
+                qtyCustomInput.focus();
                 return false;
             }
 
@@ -1045,55 +1082,94 @@
             return true;
         }
 
-        rfqForm.addEventListener('submit', function(e) {
-            e.preventDefault();
+        function buildWhatsAppMessage(data) {
+            if (currentLang === 'en') {
+                return [
+                    `*REQUEST FOR QUOTATION (RFQ)*`,
+                    `*CV. Kelapa Sejahtera Abadi*`,
+                    ``,
+                    `*1. BUYER INFORMATION*`,
+                    `• Name: ${data.name}`,
+                    `• Company: ${data.company}`,
+                    `• Email: ${data.email}`,
+                    `• WhatsApp / Phone: ${data.phone}`,
+                    ``,
+                    `*2. ORDER SPECIFICATION*`,
+                    `• Product: ${data.product}`,
+                    `• Shape / Size: ${data.shape}`,
+                    `• Estimated Quantity: ${data.qty}`,
+                    `• Destination: ${data.country}`,
+                    `• Packaging: ${data.oem}`,
+                    ``,
+                    `*3. ADDITIONAL NOTES*`,
+                    `${data.notes}`,
+                    ``,
+                    `Please share your quotation and availability. Thank you.`
+                ].join('\n');
+            }
+
+            return [
+                `*PERMINTAAN PENAWARAN (RFQ)*`,
+                `*CV. Kelapa Sejahtera Abadi*`,
+                ``,
+                `*1. DATA PEMBELI*`,
+                `• Nama: ${data.name}`,
+                `• Perusahaan: ${data.company}`,
+                `• Email: ${data.email}`,
+                `• WhatsApp / Telp: ${data.phone}`,
+                ``,
+                `*2. DETAIL PESANAN*`,
+                `• Produk: ${data.product}`,
+                `• Bentuk / Ukuran: ${data.shape}`,
+                `• Estimasi Kuantitas: ${data.qty}`,
+                `• Tujuan Pengiriman: ${data.country}`,
+                `• Kemasan OEM: ${data.oem}`,
+                ``,
+                `*3. CATATAN TAMBAHAN*`,
+                `${data.notes}`,
+                ``,
+                `Mohon informasi harga & ketersediaannya. Terima kasih.`
+            ].join('\n');
+        }
+
+        function sendRFQToWhatsApp() {
             if (!validateRFQ()) return;
 
-            const name = document.getElementById('buyer-name').value.trim();
-            const company = document.getElementById('buyer-company').value.trim();
-            const product = document.getElementById('buyer-product').value;
-            const qty = document.getElementById('buyer-qty').value;
-            const country = document.getElementById('buyer-country').value.trim();
-            const oem = document.getElementById('buyer-oem').value;
+            const data = {
+                name: document.getElementById('buyer-name').value.trim(),
+                company: document.getElementById('buyer-company').value.trim(),
+                email: document.getElementById('buyer-email').value.trim(),
+                phone: document.getElementById('buyer-phone').value.trim(),
+                product: document.getElementById('buyer-product').value,
+                shape: document.getElementById('buyer-shape').value.trim() || (currentLang === 'en' ? "Standard" : "Standar"),
+                qty: getSelectedQuantity(),
+                country: document.getElementById('buyer-country').value.trim(),
+                oem: document.getElementById('buyer-oem').value,
+                notes: document.getElementById('buyer-notes').value.trim() || "-"
+            };
 
-            const refId = "NEG-" + Math.floor(100000 + Math.random() * 900000);
-            rfqSummaryText.innerHTML = currentLang === 'en'
-                ? `Reference ID: <strong>${refId}</strong>. Thank you, <strong>${name}</strong> (${company}). Our Export Team is preparing a FOB/CIF quotation for <strong>${qty}</strong> of <strong>${product}</strong> (${oem}) destined for <strong>${country}</strong>.`
-                : `ID Referensi: <strong>${refId}</strong>. Terima kasih, <strong>${name}</strong> (${company}). Tim Ekspor kami sedang menyiapkan penawaran FOB/CIF untuk <strong>${qty}</strong> produk <strong>${product}</strong> (${oem}) tujuan <strong>${country}</strong>.`;
+            const waMessage = buildWhatsAppMessage(data);
+            const waUrl = `https://wa.me/6281234567890?text=${encodeURIComponent(waMessage)}`;
 
+            if (rfqWaFallback) rfqWaFallback.href = waUrl;
+            rfqSummaryText.textContent = currentLang === 'en'
+                ? `Order details for ${data.qty} of ${data.product} (${data.company}) have been formatted for WhatsApp.`
+                : `Detail pesanan untuk ${data.qty} produk ${data.product} (${data.company}) sudah disusun rapi dan diarahkan ke WhatsApp.`;
             rfqSuccess.classList.remove('hidden');
-            rfqSuccess.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+
+            window.open(waUrl, '_blank', 'noopener,noreferrer');
+        }
+
+        rfqForm.addEventListener('submit', function(e) {
+            e.preventDefault();
+            sendRFQToWhatsApp();
         });
 
         function resetRFQForm() {
             rfqForm.reset();
+            toggleCustomQty();
             rfqSuccess.classList.add('hidden');
             formError.classList.add('hidden');
-        }
-
-        // 6. Direct WhatsApp RFQ Formatter
-        function sendRFQToWhatsApp() {
-            const name = document.getElementById('buyer-name').value.trim() || "Calon Pembeli";
-            const company = document.getElementById('buyer-company').value.trim() || "-";
-            const product = document.getElementById('buyer-product').value;
-            const shape = document.getElementById('buyer-shape').value.trim() || "Standar";
-            const qty = document.getElementById('buyer-qty').value;
-            const country = document.getElementById('buyer-country').value.trim() || "-";
-            const oem = document.getElementById('buyer-oem').value;
-            const notes = document.getElementById('buyer-notes').value.trim() || "-";
-
-            const waMessage = `*PERMINTAAN PENAWARAN EKSPOR ARANG*%0A` +
-                `----------------------------%0A` +
-                `*Nama:* ${encodeURIComponent(name)}%0A` +
-                `*Perusahaan:* ${encodeURIComponent(company)}%0A` +
-                `*Produk:* ${encodeURIComponent(product)}%0A` +
-                `*Bentuk/Ukuran:* ${encodeURIComponent(shape)}%0A` +
-                `*Kuantitas:* ${encodeURIComponent(qty)}%0A` +
-                `*Tujuan:* ${encodeURIComponent(country)}%0A` +
-                `*Kemasan:* ${encodeURIComponent(oem)}%0A` +
-                `*Catatan:* ${encodeURIComponent(notes)}`;
-
-            window.open(`https://wa.me/6281234567890?text=${waMessage}`, '_blank', 'noopener,noreferrer');
         }
     </script>
 </body>
