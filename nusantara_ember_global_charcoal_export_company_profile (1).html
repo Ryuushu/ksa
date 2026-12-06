@@ -1,0 +1,1100 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kelapa Sejahtera Abadi | Eksportir Arang Premium Indonesia</title>
+    <!-- Tailwind CSS via CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Inter & Playfair Display -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        serif: ['Playfair Display', 'serif'],
+                    },
+                    colors: {
+                        charcoal: {
+                            950: '#18181b',
+                            900: '#27272a',
+                            800: '#3f3f46',
+                            700: '#52525b',
+                        },
+                        ember: {
+                            400: '#f59e0b',
+                            500: '#d97706',
+                            600: '#b45309',
+                            700: '#92400e',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-[#fafaf9] text-zinc-800 font-sans antialiased selection:bg-amber-500 selection:text-white">
+
+    <!-- Top Announcement Bar -->
+    <div class="bg-stone-100 border-b border-zinc-200 text-xs py-2 px-4 hidden md:block">
+        <div class="max-w-7xl mx-auto flex justify-between items-center text-zinc-600">
+            <div class="flex items-center space-x-6">
+                <span><i class="fa-solid fa-certificate text-amber-600 mr-1.5"></i> <span data-i18n="top_cert">Eksportir Tersertifikasi SGS, MSDS & SHT</span></span>
+                <span><i class="fa-solid fa-ship text-amber-600 mr-1.5"></i> <span data-i18n="top_port">FOB Tanjung Perak (Surabaya) & Tanjung Priok (Jakarta)</span></span>
+            </div>
+            <div class="flex items-center space-x-4">
+                <a href="mailto:export@nusantaraember.com" class="hover:text-amber-700 transition"><i class="fa-solid fa-envelope mr-1"></i> export@nusantaraember.com</a>
+                <span class="text-zinc-300">|</span>
+                <span class="text-amber-700 font-semibold"><i class="fa-solid fa-fire-flame-curved mr-1"></i> <span data-i18n="top_capacity">Kapasitas Produksi 200+ Ton/Bulan</span></span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Sticky Responsive Navbar -->
+    <header class="sticky top-0 z-50 bg-white/90 backdrop-blur-md border-b border-zinc-200 shadow-sm transition-all">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <!-- Brand Logo -->
+                <a href="#home" class="flex items-center space-x-3 group">
+                    <img
+  src="logo.jpeg"
+  alt="Fire Icon"
+  class="w-10 h-10 rounded-xl shadow-md shadow-amber-500/20 group-hover:scale-105 transition object-cover"
+/>
+                    <div>
+                        <span class="font-serif font-bold text-xl tracking-wide text-zinc-900 block leading-none">KELAPA</span>
+                        <span class="text-[11px] font-bold tracking-[0.25em] text-amber-600 uppercase block mt-1">Sejahtera Abadi</span>
+                    </div>
+                </a>
+
+                <!-- Desktop Navigation -->
+                <nav class="hidden lg:flex items-center space-x-7 text-sm font-medium">
+                    <a href="#home" class="text-zinc-700 hover:text-amber-600 transition" data-i18n="nav_home">Beranda</a>
+                    <a href="#about" class="text-zinc-700 hover:text-amber-600 transition" data-i18n="nav_about">Tentang Kami</a>
+                    <a href="#products" class="text-zinc-700 hover:text-amber-600 transition" data-i18n="nav_products">Produk</a>
+                    <a href="#specifications" class="text-zinc-700 hover:text-amber-600 transition" data-i18n="nav_specs">Spesifikasi & Mutu</a>
+                    <a href="#logistics" class="text-zinc-700 hover:text-amber-600 transition" data-i18n="nav_logistics">Ekspor & Logistik</a>
+                    <a href="#rfq" class="px-4 py-2.5 rounded-xl bg-amber-600 hover:bg-amber-700 text-white font-semibold transition shadow-sm shadow-amber-600/20" data-i18n="nav_quote">Minta Penawaran</a>
+                </nav>
+
+                <!-- Language Switcher & Mobile Menu Toggle -->
+                <div class="flex items-center space-x-3">
+                    <!-- Bilingual Switcher (ID Default) -->
+                    <div class="bg-stone-100 border border-zinc-200 rounded-xl p-1 flex items-center text-xs font-bold">
+                        <button id="lang-id" onclick="setLanguage('id')" class="px-2.5 py-1.5 rounded-lg bg-amber-600 text-white shadow-sm transition">ID</button>
+                        <button id="lang-en" onclick="setLanguage('en')" class="px-2.5 py-1.5 rounded-lg text-zinc-600 hover:text-zinc-900 transition">EN</button>
+                    </div>
+
+                    <!-- Mobile Menu Button -->
+                    <button id="mobile-menu-btn" class="lg:hidden p-2.5 rounded-xl bg-stone-100 border border-zinc-200 text-zinc-700 hover:text-zinc-900 focus:outline-none">
+                        <i class="fa-solid fa-bars text-lg"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Dropdown Menu -->
+        <div id="mobile-menu" class="hidden lg:hidden bg-white border-b border-zinc-200 px-4 pt-2 pb-6 space-y-2 shadow-lg">
+            <a href="#home" class="mobile-link block px-3 py-2.5 rounded-xl text-base font-medium text-zinc-700 hover:bg-amber-50 hover:text-amber-700" data-i18n="nav_home">Beranda</a>
+            <a href="#about" class="mobile-link block px-3 py-2.5 rounded-xl text-base font-medium text-zinc-700 hover:bg-amber-50 hover:text-amber-700" data-i18n="nav_about">Tentang Kami</a>
+            <a href="#products" class="mobile-link block px-3 py-2.5 rounded-xl text-base font-medium text-zinc-700 hover:bg-amber-50 hover:text-amber-700" data-i18n="nav_products">Produk</a>
+            <a href="#specifications" class="mobile-link block px-3 py-2.5 rounded-xl text-base font-medium text-zinc-700 hover:bg-amber-50 hover:text-amber-700" data-i18n="nav_specs">Spesifikasi & Mutu</a>
+            <a href="#logistics" class="mobile-link block px-3 py-2.5 rounded-xl text-base font-medium text-zinc-700 hover:bg-amber-50 hover:text-amber-700" data-i18n="nav_logistics">Ekspor & Logistik</a>
+            <a href="#rfq" class="mobile-link block px-3 py-3 mt-2 rounded-xl text-center font-bold bg-amber-600 text-white" data-i18n="nav_quote">Minta Penawaran</a>
+        </div>
+    </header>
+
+    <!-- 1. HERO SECTION (Editorial Light Split Layout) -->
+    <section id="home" class="relative overflow-hidden pt-12 pb-24 lg:pt-20 lg:pb-28 border-b border-zinc-200 bg-gradient-to-b from-white via-[#fafaf9] to-stone-100/80">
+        <!-- Subtle Warm Ambient Glow -->
+        <div class="absolute top-0 right-0 w-[500px] h-[500px] bg-amber-400/10 rounded-full blur-3xl pointer-events-none"></div>
+        <div class="absolute bottom-0 left-0 w-96 h-96 bg-orange-300/10 rounded-full blur-3xl pointer-events-none"></div>
+
+        <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-12 gap-12 items-center">
+                <!-- Left Typography & CTAs -->
+                <div class="lg:col-span-7">
+                    <div class="inline-flex items-center space-x-2 px-3.5 py-1.5 rounded-full bg-amber-50 border border-amber-200 text-amber-800 text-xs font-bold uppercase tracking-wider mb-6">
+                        <span class="w-2 h-2 rounded-full bg-amber-600 animate-pulse"></span>
+                        <span data-i18n="hero_badge">Pabrik Produsen Langsung & Eksportir Global</span>
+                    </div>
+                    
+                    <h1 class="font-serif text-4xl sm:text-5xl lg:text-[3.35rem] font-bold text-zinc-900 leading-[1.15] mb-6" data-i18n="hero_title">
+                        Mengolah Sumber Daya Kelapa Indonesia Menjadi Produk Berkelas Dunia.
+                    </h1>
+                    
+                    <p class="text-base sm:text-lg text-zinc-600 leading-relaxed mb-8 font-normal" data-i18n="hero_subtitle">
+                        Menghadirkan produk turunan kelapa pilihan,mulai dari kelapa butir,white meat/daging putih kelapa, arang tempurung kelapa berkualitas tinggi yang diproses secara presisi untuk memenuhi kebutuhan pasar domestik dan global.
+                    </p>
+
+                    <!-- CTA Buttons -->
+                    <div class="flex flex-col sm:flex-row gap-4">
+                        <a href="#rfq" class="px-8 py-4 rounded-xl bg-amber-600 hover:bg-amber-700 text-white font-bold text-center text-sm sm:text-base shadow-lg shadow-amber-600/20 transition transform hover:-translate-y-0.5 flex items-center justify-center space-x-2">
+                            <i class="fa-solid fa-file-signature"></i>
+                            <span data-i18n="hero_cta_quote">Minta Penawaran / Sampel Gratis</span>
+                        </a>
+                        <a href="#products" class="px-8 py-4 rounded-xl bg-white hover:bg-stone-50 text-zinc-800 border border-zinc-300 font-semibold text-center text-sm sm:text-base shadow-sm transition flex items-center justify-center space-x-2">
+                            <span data-i18n="hero_cta_products">Lihat Katalog Produk</span>
+                            <i class="fa-solid fa-arrow-right text-amber-600"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Right Light-Framed Visual Showcase -->
+                <div class="lg:col-span-5">
+                    <div class="relative bg-white p-3 rounded-3xl border border-zinc-200 shadow-xl">
+                        <div class="rounded-2xl overflow-hidden aspect-[4/3] bg-stone-100">
+                            <img src="assets/images/hero-arang-bara.jpg" 
+                                 onerror="this.src='https://placehold.co/800x600/f5f5f4/d97706?text=Arang+Briket+Premium+Indonesia'" 
+                                 alt="Briket Arang Tempurung Kelapa Menyala" 
+                                 class="w-full h-full object-cover">
+                        </div>
+                        <div class="mt-3 px-2 py-2 flex items-center justify-between text-xs">
+                            <div class="flex items-center space-x-2">
+                                <span class="px-2.5 py-1 rounded-lg bg-amber-50 text-amber-800 font-bold border border-amber-200">Abu Putih &lt; 2,2%</span>
+                                <span class="px-2.5 py-1 rounded-lg bg-stone-100 text-zinc-700 font-semibold border border-zinc-200">7.500+ Kcal/kg</span>
+                            </div>
+                            <span class="text-zinc-500 font-medium hidden sm:inline"><i class="fa-solid fa-check-circle text-emerald-600 mr-1"></i>Standar Ekspor</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 2. KEY METRICS & TRUST BADGES -->
+    <section class="relative z-20 -mt-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6">
+            <!-- Metric 1 -->
+            <div class="bg-white border border-zinc-200 rounded-2xl p-6 shadow-md hover:border-amber-400 transition">
+                <div class="w-11 h-11 rounded-xl bg-amber-50 border border-amber-200 text-amber-600 flex items-center justify-center mb-4">
+                    <i class="fa-solid fa-industry text-xl"></i>
+                </div>
+                <div class="text-2xl sm:text-3xl font-extrabold text-zinc-900 mb-1">200+ Ton</div>
+                <div class="text-xs sm:text-sm text-zinc-500 font-medium" data-i18n="metric_1">Kapasitas Produksi Bulanan</div>
+            </div>
+            <!-- Metric 2 -->
+            <div class="bg-white border border-zinc-200 rounded-2xl p-6 shadow-md hover:border-amber-400 transition">
+                <div class="w-11 h-11 rounded-xl bg-amber-50 border border-amber-200 text-amber-600 flex items-center justify-center mb-4">
+                    <i class="fa-solid fa-earth-americas text-xl"></i>
+                </div>
+                <div class="text-2xl sm:text-3xl font-extrabold text-zinc-900 mb-1">25+</div>
+                <div class="text-xs sm:text-sm text-zinc-500 font-medium" data-i18n="metric_2">Negara Tujuan Ekspor</div>
+            </div>
+            <!-- Metric 3 -->
+            <div class="bg-white border border-zinc-200 rounded-2xl p-6 shadow-md hover:border-amber-400 transition">
+                <div class="w-11 h-11 rounded-xl bg-amber-50 border border-amber-200 text-amber-600 flex items-center justify-center mb-4">
+                    <i class="fa-solid fa-leaf text-xl"></i>
+                </div>
+                <div class="text-2xl sm:text-3xl font-extrabold text-zinc-900 mb-1">100%</div>
+                <div class="text-xs sm:text-sm text-zinc-500 font-medium" data-i18n="metric_3">Biomassa Alami & Ramah Lingkungan</div>
+            </div>
+            <!-- Metric 4 -->
+            <div class="bg-white border border-zinc-200 rounded-2xl p-6 shadow-md hover:border-amber-400 transition">
+                <div class="w-11 h-11 rounded-xl bg-amber-50 border border-amber-200 text-amber-600 flex items-center justify-center mb-4">
+                    <i class="fa-solid fa-shield-halved text-xl"></i>
+                </div>
+                <div class="text-2xl sm:text-3xl font-extrabold text-zinc-900 mb-1">SGS & MSDS</div>
+                <div class="text-xs sm:text-sm text-zinc-500 font-medium" data-i18n="metric_4">Uji Lab & Sertifikat Ekspor</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. ABOUT US & PRODUCTION PROCESS -->
+    <section id="about" class="py-20 lg:py-28 border-b border-zinc-200 bg-[#fafaf9]">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-12 gap-12 items-center mb-20">
+                <!-- Left Image -->
+                <div class="lg:col-span-5 relative">
+                    <div class="rounded-2xl overflow-hidden border border-zinc-200 shadow-lg bg-white p-2">
+                        <img src="assets/images/tentang-perkebunan-kelapa.jpg" 
+                             onerror="this.src='https://placehold.co/800x900/f5f5f4/d97706?text=Pasokan+Tempurung+Kelapa+Indonesia'" 
+                             alt="Bahan Baku Tempurung Kelapa Indonesia" 
+                             class="w-full h-[410px] object-cover rounded-xl">
+                    </div>
+                    <div class="absolute -bottom-6 -right-2 sm:right-6 bg-white border border-amber-200 rounded-2xl p-5 shadow-xl max-w-xs">
+                        <p class="text-amber-700 font-bold text-sm mb-1" data-i18n="about_badge_title">Pemilihan Kelapa yang Terbaik</p>
+                        <p class="text-xs text-zinc-600 leading-relaxed" data-i18n="about_badge_desc">Kelapa kami 100% kelapa murni yang berkualitas tinggi dari seluruh daerah indonesia.</p>
+                    </div>
+                </div>
+
+                <!-- Right Content -->
+                <div class="lg:col-span-7">
+                    <span class="text-amber-600 font-bold text-xs uppercase tracking-widest block mb-2" data-i18n="about_eyebrow">Tentang CV.Kelapa Sejahtera Abadi</span>
+                    <h2 class="font-serif text-3xl sm:text-4xl font-bold text-zinc-900 mb-6" data-i18n="about_title">
+                        Lebih dari Komoditas—Penghidupan Petani, Pekerja &amp; Mitra.
+                    </h2>
+                    <p class="text-zinc-700 leading-relaxed mb-5" data-i18n="about_p1">
+                        CV Kelapa Sejahtera Abadi adalah perusahaan yang bergerak di bidang pengolahan dan perdagangan produk turunan kelapa untuk pasar lokal maupun mancanegara. Berlokasi di wilayah penghasil kelapa yang subur, kami menjaga setiap tahap produksi mulai dari pemilihan bahan baku, pengolahan, hingga pengemasan akhir agar standar kualitas tetap konsisten di setiap pengiriman.
+                    </p>
+                    <p class="text-zinc-600 leading-relaxed mb-8" data-i18n="about_p2">
+                        Setiap batch melewati verifikasi laboratorium ketat—menguji kadar air, kadar abu, dan volatile matter—untuk menjamin pembakaran tanpa asap, tanpa bau, tanpa percikan api, dan durasi bara yang tahan lama.
+                    </p>
+
+                    <div class="grid sm:grid-cols-2 gap-4">
+                        <div class="flex items-start space-x-3 bg-white p-4 rounded-xl border border-zinc-200 shadow-sm">
+                            <i class="fa-solid fa-check-circle text-amber-600 mt-1"></i>
+                            <div>
+                                <h4 class="text-zinc-900 font-bold text-sm" data-i18n="about_feat1_t">100% Bahan Baku Pilihan</h4>
+                                <p class="text-xs text-zinc-500 mt-1" data-i18n="about_feat1_d">Dipanen langsung dari perkebunan kelapa terbaik di Indonesia.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start space-x-3 bg-white p-4 rounded-xl border border-zinc-200 shadow-sm">
+                            <i class="fa-solid fa-check-circle text-amber-600 mt-1"></i>
+                            <div>
+                                <h4 class="text-zinc-900 font-bold text-sm" data-i18n="about_feat2_t">Lokal & Internasional</h4>
+                                <p class="text-xs text-zinc-500 mt-1" data-i18n="about_feat2_d">Jaringan distribusi siap melayani pengiriman ke seluruh dunia.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. INTERACTIVE PRODUCT CATALOG -->
+    <section id="products" class="py-20 lg:py-28 border-b border-zinc-200 bg-stone-100/70">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-12">
+                <span class="text-amber-600 font-bold text-xs uppercase tracking-widest block mb-2" data-i18n="prod_eyebrow">Jajaran Produk Ekspor</span>
+                <h2 class="font-serif text-3xl sm:text-4xl font-bold text-zinc-900 mb-4" data-i18n="prod_title">Varian Arang Berkualitas untuk Setiap Industri</h2>
+                <p class="text-zinc-600 text-sm sm:text-base" data-i18n="prod_subtitle">Filter berdasarkan kategori untuk melihat spesifikasi teknis, dimensi standar, dan opsi kemasan OEM.</p>
+            </div>
+
+            <!-- Category Filter Tabs -->
+            <div class="flex flex-wrap justify-center gap-2 sm:gap-3 mb-12" id="product-filters">
+                <button onclick="filterProducts('all')" class="filter-btn active px-5 py-2.5 rounded-xl text-xs sm:text-sm font-bold bg-amber-600 text-white shadow-sm transition" data-filter="all" data-i18n="filter_all">Semua Produk</button>
+                <button onclick="filterProducts('shisha')" class="filter-btn px-5 py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-white text-zinc-700 border border-zinc-300 hover:border-amber-500 transition" data-filter="shisha" data-i18n="filter_shisha">White Meat</button>
+                <button onclick="filterProducts('bbq')" class="filter-btn px-5 py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-white text-zinc-700 border border-zinc-300 hover:border-amber-500 transition" data-filter="bbq" data-i18n="filter_bbq">Kelapa Butir</button>
+                <button onclick="filterProducts('hardwood')" class="filter-btn px-5 py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-white text-zinc-700 border border-zinc-300 hover:border-amber-500 transition" data-filter="hardwood" data-i18n="filter_hardwood">Arang Tempurung Kelapa</button>
+            </div>
+
+            <!-- Product Cards Grid -->
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8 items-center py-6" id="product-grid">
+    
+    <!-- Product 1 (Kiri): Kelapa Butir -->
+    <div class="product-card bg-white/90 border border-zinc-200/90 rounded-2xl overflow-hidden flex flex-col justify-between hover:border-amber-400 transition shadow-sm opacity-95 hover:opacity-100" data-category="kelapa">
+        <div>
+            <div class="relative h-48 overflow-hidden bg-stone-100">
+                <img src="assets/images/produk-kelapa-butir.jpg" 
+                     onerror="this.src='https://placehold.co/600x400/f5f5f4/d97706?text=Kelapa+Butir'" 
+                     alt="Kelapa Butir" class="w-full h-full object-cover">
+                <span class="absolute top-3 left-3 px-3 py-1 rounded-lg bg-white/95 text-zinc-600 text-[11px] font-bold uppercase border border-zinc-200 shadow-sm">Grade Ekspor</span>
+            </div>
+            <div class="p-6">
+                <h3 class="text-lg font-bold text-zinc-800 mb-2" data-i18n="p1_name">Kelapa Butir</h3>
+                <p class="text-xs text-zinc-500 leading-relaxed" data-i18n="p1_desc">Kelapa tua pilihan dengan daging buah tebal, kadar air optimal, dan ukuran seragam untuk kebutuhan industri maupun distribusi pasar.</p>
+            </div>
+        </div>
+        <div class="px-6 pb-6">
+            <button onclick="inquireProduct('Kelapa Butir')" class="w-full py-3 rounded-xl bg-stone-100 hover:bg-zinc-800 text-zinc-700 hover:text-white border border-zinc-200 font-bold text-xs uppercase tracking-wider transition flex items-center justify-center space-x-2">
+                <span data-i18n="btn_inquire">Tanyakan Produk</span>
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+            </button>
+        </div>
+    </div>
+
+    <!-- Product 2 (Tengah - SUPER HIGHLIGHT BEST VALUE): Arang Tempurung Kelapa -->
+    <div class="product-card relative z-10 bg-white border-[3px] border-amber-500 rounded-3xl overflow-hidden flex flex-col justify-between shadow-[0_20px_50px_-12px_rgba(217,119,6,0.35)] lg:scale-105 lg:-translate-y-3 ring-4 ring-amber-400/20 transition duration-300" data-category="arang">
+        
+        <!-- Top Premium Ribbon Banner -->
+        <div class="bg-gradient-to-r from-amber-600 via-amber-500 to-amber-600 text-white text-center py-2.5 px-4 text-xs font-black uppercase tracking-widest flex items-center justify-center gap-2 shadow-sm">
+            <i class="fa-solid fa-crown text-yellow-200 text-sm"></i>
+            <span>BEST VALUE • PRODUK UTAMA EKSPOR</span>
+            <i class="fa-solid fa-crown text-yellow-200 text-sm"></i>
+        </div>
+
+        <div>
+            <!-- Gambar Lebih Tinggi & Bersih -->
+            <div class="relative h-60 overflow-hidden bg-zinc-900">
+                <img src="assets/images/produk-arang-tempurung.jpg" 
+                     onerror="this.src='https://placehold.co/600x400/18181b/f59e0b?text=Arang+Tempurung+Kelapa'" 
+                     alt="Arang Tempurung Kelapa" class="w-full h-full object-cover scale-105 hover:scale-110 transition duration-500">
+                <div class="absolute inset-0 bg-gradient-to-t from-zinc-950/60 via-transparent to-transparent"></div>
+                
+                <div class="absolute bottom-3 left-4 right-4 flex items-center justify-between text-white">
+                    <span class="text-xs font-bold uppercase tracking-wider text-amber-300">100% Tempurung Pilihan</span>
+                    <span class="px-2.5 py-0.5 rounded-full bg-amber-500 text-zinc-950 text-[10px] font-black uppercase">Paling Dicari</span>
+                </div>
+            </div>
+
+            <!-- Konten Utama Kartu Tengah (Judul & Deskripsi Saja) -->
+            <div class="p-7 bg-gradient-to-b from-amber-50/80 via-white to-white">
+                <h3 class="text-2xl font-black text-zinc-900 tracking-tight mb-3" data-i18n="p3_name">Arang Tempurung Kelapa</h3>
+                <p class="text-sm text-zinc-700 leading-relaxed" data-i18n="p3_desc">Arang alami berbahan dasar tempurung kelapa pilihan dengan pembakaran stabil, panas optimal, dan kualitas yang terjaga untuk kebutuhan pasar dalam dan luar negeri.</p>
+            </div>
+        </div>
+
+        <!-- CTA Utama Sangat Kontras -->
+        <div class="px-7 pb-7 bg-white">
+            <button onclick="inquireProduct('Arang Tempurung Kelapa (Best Value)')" class="w-full py-4 rounded-xl bg-gradient-to-r from-amber-600 to-orange-600 hover:from-amber-500 hover:to-orange-500 text-white shadow-lg shadow-amber-600/35 font-extrabold text-xs uppercase tracking-widest transition transform hover:-translate-y-0.5 flex items-center justify-center space-x-2">
+                <span data-i18n="btn_inquire">Minta Penawaran Sekarang</span>
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+            </button>
+        </div>
+    </div>
+
+    <!-- Product 3 (Kanan): White Meat (Daging Kelapa Putih) -->
+    <div class="product-card bg-white/90 border border-zinc-200/90 rounded-2xl overflow-hidden flex flex-col justify-between hover:border-amber-400 transition shadow-sm opacity-95 hover:opacity-100" data-category="whitemeat">
+        <div>
+            <div class="relative h-48 overflow-hidden bg-stone-100">
+                <img src="assets/images/produk-white-meat.jpg" 
+                     onerror="this.src='https://placehold.co/600x400/f5f5f4/d97706?text=White+Meat'" 
+                     alt="White Meat (Daging Kelapa Putih)" class="w-full h-full object-cover">
+                <span class="absolute top-3 left-3 px-3 py-1 rounded-lg bg-white/95 text-zinc-600 text-[11px] font-bold uppercase border border-zinc-200 shadow-sm">Higienis & Segar</span>
+            </div>
+            <div class="p-6">
+                <h3 class="text-lg font-bold text-zinc-800 mb-2" data-i18n="p2_name">White Meat (Daging Kelapa Putih)</h3>
+                <p class="text-xs text-zinc-500 leading-relaxed" data-i18n="p2_desc">Daging kelapa putih segar dan murni yang diproses secara higienis untuk mendukung berbagai kebutuhan pengolahan pangan dan komoditas turunan kelapa.</p>
+            </div>
+        </div>
+        <div class="px-6 pb-6">
+            <button onclick="inquireProduct('White Meat (Daging Kelapa Putih)')" class="w-full py-3 rounded-xl bg-stone-100 hover:bg-zinc-800 text-zinc-700 hover:text-white border border-zinc-200 font-bold text-xs uppercase tracking-wider transition flex items-center justify-center space-x-2">
+                <span data-i18n="btn_inquire">Tanyakan Produk</span>
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+            </button>
+        </div>
+    </div>
+
+</div>
+        </div>
+    </section>
+
+    <!-- 5. EXPORT LOGISTICS & PACKAGING -->
+<section id="specifications" class="py-20 lg:py-28 border-b border-zinc-200 bg-white">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        
+        <!-- Header Section -->
+        <div id="logistics" class="pt-4">
+            <div class="text-center max-w-2xl mx-auto mb-14">
+                <span class="inline-block px-3.5 py-1 rounded-full bg-amber-50 border border-amber-200 text-amber-700 font-bold text-xs uppercase tracking-widest mb-3" data-i18n="log_eyebrow">Pengiriman Global & Kemasan OEM</span>
+                <h2 class="font-serif text-3xl sm:text-4xl font-bold text-zinc-900 mb-3" data-i18n="log_title">Standar Kemasan & Pengiriman Ekspor</h2>
+                <p class="text-sm text-zinc-600">Solusi pengemasan kustom dan pengiriman skala penuh menggunakan kontainer 40ft High Cube untuk efisiensi biaya logistik maksimal.</p>
+            </div>
+
+            <!-- 2-Column Balanced Grid -->
+            <div class="grid lg:grid-cols-2 gap-8 items-stretch">
+                
+                <!-- Kolom Kiri: OEM Packaging Card -->
+                <div class="bg-[#fafaf9] border border-zinc-200 rounded-3xl p-8 sm:p-10 flex flex-col justify-between shadow-sm hover:border-amber-300 transition">
+                    <div>
+                        <div class="flex items-center justify-between mb-6">
+                            <div class="w-14 h-14 rounded-2xl bg-amber-100/80 border border-amber-200 text-amber-700 flex items-center justify-center">
+                                <i class="fa-solid fa-boxes-packing text-2xl"></i>
+                            </div>
+                            <span class="px-3 py-1 rounded-full bg-white border border-zinc-200 text-zinc-700 text-xs font-bold uppercase tracking-wider">Custom Branding</span>
+                        </div>
+                        
+                        <h3 class="text-2xl font-bold text-zinc-900 mb-3" data-i18n="pack_title">Kemasan OEM / Private Label</h3>
+                        <p class="text-sm text-zinc-600 leading-relaxed mb-7" data-i18n="pack_desc">Kustomisasi penuh untuk pemilik merek ritel, importir, dan distributor dengan perlindungan anti-lembap berlapis:</p>
+                        
+                        <ul class="space-y-4 text-sm text-zinc-700">
+                            <li class="flex items-start space-x-3 bg-white p-3.5 rounded-xl border border-zinc-200/80">
+                                <i class="fa-solid fa-circle-check text-amber-600 mt-0.5 text-base"></i>
+                                <span data-i18n="pack_li1"><strong>Inner Box Full-Color:</strong> Plastik dalam segel rapat + kotak ritel ukuran 1kg / 2kg / 5kg.</span>
+                            </li>
+                            <li class="flex items-start space-x-3 bg-white p-3.5 rounded-xl border border-zinc-200/80">
+                                <i class="fa-solid fa-circle-check text-amber-600 mt-0.5 text-base"></i>
+                                <span data-i18n="pack_li2"><strong>Master Karton 5-Ply:</strong> Kardus tebal tahan tekan dan tumpukan kontainer (10kg / 12kg / 20kg).</span>
+                            </li>
+                            <li class="flex items-start space-x-3 bg-white p-3.5 rounded-xl border border-zinc-200/80">
+                                <i class="fa-solid fa-circle-check text-amber-600 mt-0.5 text-base"></i>
+                                <span data-i18n="pack_li3"><strong>Karung Woven PP / Kraft:</strong> Kemasan curah berat (10kg / 15kg / 20kg) untuk komoditas arang & turunan kelapa.</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                   
+                </div>
+
+                <!-- Kolom Kanan: Single Featured Container (40ft HC FCL) -->
+                <div class="relative bg-gradient-to-br from-amber-50/90 via-white to-orange-50/40 border-2 border-amber-500 rounded-3xl p-8 sm:p-10 flex flex-col justify-between shadow-xl shadow-amber-500/10">
+                    <div>
+                        <div class="flex flex-wrap items-center justify-between gap-3 mb-6">
+                            <div class="w-14 h-14 rounded-2xl bg-amber-600 text-white flex items-center justify-center shadow-md shadow-amber-600/25">
+                                <i class="fa-solid fa-ship text-2xl"></i>
+                            </div>
+                            <span class="px-3.5 py-1.5 rounded-full bg-amber-600 text-white text-xs font-extrabold uppercase tracking-wider shadow-sm">
+                                <i class="fa-solid fa-star text-yellow-200 mr-1"></i> Kapasitas Ekspor Utama
+                            </span>
+                        </div>
+
+                        <h3 class="text-2xl font-extrabold text-zinc-900 mb-2">Kontainer 40ft High Cube (HC)</h3>
+                        <p class="text-sm text-zinc-600 leading-relaxed mb-7" data-i18n="c40_sub">Standar pengiriman kontainer penuh (FCL) dengan volume maksimal untuk menekan biaya ongkos kirim per ton ke pelabuhan tujuan Anda.</p>
+                        
+                        <!-- Grid Metrik Kontainer 40ft -->
+                        <div class="grid grid-cols-2 gap-3.5 mb-6">
+                            <div class="bg-white p-4 rounded-2xl border border-amber-200/90 shadow-sm">
+                                <span class="block text-xs text-zinc-500 mb-1" data-i18n="c_briq">Muatan Kemasan Karton</span>
+                                <span class="text-lg font-black text-zinc-900">25 – 26,5 MT</span>
+                            </div>
+                            <div class="bg-white p-4 rounded-2xl border border-amber-200/90 shadow-sm">
+                                <span class="block text-xs text-zinc-500 mb-1" data-i18n="c_lump">Muatan Kemasan Karung</span>
+                                <span class="text-lg font-black text-zinc-900">20 – 23 MT</span>
+                            </div>
+                            <div class="bg-white p-4 rounded-2xl border border-amber-200/90 shadow-sm">
+                                <span class="block text-xs text-zinc-500 mb-1" data-i18n="c_lead">Waktu Produksi</span>
+                                <span class="text-sm font-bold text-amber-700">14 – 21 Hari Kerja</span>
+                            </div>
+                            <div class="bg-white p-4 rounded-2xl border border-amber-200/90 shadow-sm">
+                                <span class="block text-xs text-zinc-500 mb-1">Skema Pengiriman</span>
+                                <span class="text-sm font-bold text-amber-700">FOB / CNF / CIF</span>
+                            </div>
+                        </div>
+
+                        <!-- Kelengkapan Dokumen -->
+                        <div class="bg-amber-100/60 border border-amber-200 rounded-2xl p-4 text-xs text-zinc-700 space-y-2">
+                            <div class="font-bold text-amber-900 flex items-center gap-1.5">
+                                <i class="fa-solid fa-file-shield text-amber-700"></i>
+                                <span>Kelengkapan Dokumen & Inspeksi Ekspor:</span>
+                            </div>
+                            <p class="leading-relaxed" data-i18n="c40_doc">Dilengkapi COA, MSDS, SHT (Self-Heating Test), COO, Bill of Lading, serta mendukung inspeksi pra-pengapalan SGS / Intertek / Sucofindo.</p>
+                        </div>
+                    </div>
+
+                    
+                </div>
+
+            </div>
+        </div>
+    </div>
+</section>
+
+    <!-- 6. INTERACTIVE REQUEST FOR QUOTATION (RFQ) & WHATSAPP INTEGRATION -->
+    <section id="rfq" class="py-20 lg:py-28 bg-stone-100/70">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-12 gap-12">
+                
+                <!-- Left Export Desk Contact Info -->
+                <div class="lg:col-span-5 flex flex-col justify-between">
+                    <div>
+                        <span class="text-amber-600 font-bold text-xs uppercase tracking-widest block mb-2" data-i18n="rfq_eyebrow">Meja Layanan Ekspor Langsung</span>
+                        <h2 class="font-serif text-3xl sm:text-4xl font-bold text-zinc-900 mb-5" data-i18n="rfq_title">Minta Penawaran Harga FOB / CIF atau Kotak Sampel</h2>
+                        <p class="text-zinc-600 text-sm sm:text-base leading-relaxed mb-8" data-i18n="rfq_desc">
+                            Lengkapi formulir spesifikasi di samping untuk menerima Proforma Quotation resmi dalam 12 jam kerja. Butuh harga cepat atau pengiriman sampel via DHL? Hubungi Manajer Ekspor kami via WhatsApp.
+                        </p>
+
+                        <!-- Direct WhatsApp Quick Action -->
+                        <a href="https://wa.me/6281234567890?text=Halo%20Nusantara%20Ember%20Global%2C%20saya%20ingin%20meminta%20penawaran%20ekspor%20arang." 
+                           target="_blank" rel="noopener noreferrer"
+                           class="w-full sm:w-auto inline-flex items-center justify-center space-x-3 px-6 py-4 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-sm shadow-lg shadow-emerald-600/20 transition mb-8">
+                            <i class="fa-brands fa-whatsapp text-2xl"></i>
+                            <span data-i18n="btn_wa_direct">Chat Tim Ekspor via WhatsApp</span>
+                        </a>
+                    </div>
+
+                    <div class="bg-white border border-zinc-200 rounded-2xl p-6 space-y-4 shadow-sm">
+                        <div class="flex items-start space-x-3.5">
+                            <i class="fa-solid fa-location-dot text-amber-600 mt-1"></i>
+                            <div>
+                                <h4 class="text-zinc-900 font-bold text-sm" data-i18n="info_office">Kantor Ekspor & Pabrik</h4>
+                                <p class="text-xs text-zinc-600 mt-0.5">Jl. Raya Industri No. 88, Sidoarjo – Surabaya, Jawa Timur 61252, Indonesia</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start space-x-3.5">
+                            <i class="fa-solid fa-envelope text-amber-600 mt-1"></i>
+                            <div>
+                                <h4 class="text-zinc-900 font-bold text-sm" data-i18n="info_email">Email Penjualan Ekspor</h4>
+                                <p class="text-xs text-zinc-600 mt-0.5">export@nusantaraember.com | sales@nusantaraember.com</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start space-x-3.5">
+                            <i class="fa-solid fa-credit-card text-amber-600 mt-1"></i>
+                            <div>
+                                <h4 class="text-zinc-900 font-bold text-sm" data-i18n="info_pay">Metode Pembayaran Ekspor</h4>
+                                <p class="text-xs text-zinc-600 mt-0.5">T/T (Telegraphic Transfer) & Irrevocable L/C at Sight</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Interactive RFQ Form -->
+                <div class="lg:col-span-7">
+                    <div class="bg-white border border-zinc-200 rounded-2xl p-6 sm:p-10 shadow-xl">
+                        <form id="rfq-form" class="space-y-5" novalidate>
+                            <div class="grid sm:grid-cols-2 gap-5">
+                                <div>
+                                    <label class="block text-xs font-bold uppercase tracking-wider text-zinc-700 mb-2" data-i18n="lbl_name">Nama Lengkap *</label>
+                                    <input type="text" id="buyer-name" required placeholder="Contoh: Budi Santoso / Tariq Al-Mansoor" 
+                                           class="w-full px-4 py-3 rounded-xl bg-white border border-zinc-300 text-zinc-900 placeholder-zinc-400 text-sm focus:outline-none focus:border-amber-600 focus:ring-2 focus:ring-amber-500/20 transition">
+                                </div>
+                                <div>
+                                    <label class="block text-xs font-bold uppercase tracking-wider text-zinc-700 mb-2" data-i18n="lbl_company">Nama Perusahaan *</label>
+                                    <input type="text" id="buyer-company" required placeholder="Contoh: PT Indo Energi / Al-Noor Trading LLC" 
+                                           class="w-full px-4 py-3 rounded-xl bg-white border border-zinc-300 text-zinc-900 placeholder-zinc-400 text-sm focus:outline-none focus:border-amber-600 focus:ring-2 focus:ring-amber-500/20 transition">
+                                </div>
+                            </div>
+
+                            <div class="grid sm:grid-cols-2 gap-5">
+                                <div>
+                                    <label class="block text-xs font-bold uppercase tracking-wider text-zinc-700 mb-2" data-i18n="lbl_email">Email Bisnis *</label>
+                                    <input type="email" id="buyer-email" required placeholder="nama@perusahaan.com" 
+                                           class="w-full px-4 py-3 rounded-xl bg-white border border-zinc-300 text-zinc-900 placeholder-zinc-400 text-sm focus:outline-none focus:border-amber-600 focus:ring-2 focus:ring-amber-500/20 transition">
+                                </div>
+                                <div>
+                                    <label class="block text-xs font-bold uppercase tracking-wider text-zinc-700 mb-2" data-i18n="lbl_phone">Nomor WhatsApp / Telepon *</label>
+                                    <input type="tel" id="buyer-phone" required placeholder="+62 812 3456 7890" 
+                                           class="w-full px-4 py-3 rounded-xl bg-white border border-zinc-300 text-zinc-900 placeholder-zinc-400 text-sm focus:outline-none focus:border-amber-600 focus:ring-2 focus:ring-amber-500/20 transition">
+                                </div>
+                            </div>
+
+                            <div class="grid sm:grid-cols-2 gap-5">
+                                <div>
+                                    <label class="block text-xs font-bold uppercase tracking-wider text-zinc-700 mb-2" data-i18n="lbl_product">Jenis Produk *</label>
+                                    <select id="buyer-product" class="w-full px-4 py-3 rounded-xl bg-white border border-zinc-300 text-zinc-900 text-sm focus:outline-none focus:border-amber-600 focus:ring-2 focus:ring-amber-500/20 transition">
+                                        <option value="Briket Tempurung Kelapa (Shisha/Hookah)">Briket Tempurung Kelapa (Shisha/Hookah)</option>
+                                        <option value="Briket Arang BBQ (Pillow/Hexagonal)">Briket Arang BBQ (Pillow/Hexagonal)</option>
+                                        <option value="Arang Kayu Keras (Tamarind/Halaban/Bakau)">Arang Kayu Keras (Tamarind/Halaban/Bakau)</option>
+                                        <option value="Briket Serbuk Kayu (Batang Hexagonal)">Briket Serbuk Kayu (Batang Hexagonal)</option>
+                                    </select>
+                                </div>
+                                <div>
+                                    <label class="block text-xs font-bold uppercase tracking-wider text-zinc-700 mb-2" data-i18n="lbl_shape">Spesifikasi Bentuk / Ukuran</label>
+                                    <input type="text" id="buyer-shape" placeholder="Contoh: Cube 25x25x25mm / Hexagonal / Lump 5-15cm" 
+                                           class="w-full px-4 py-3 rounded-xl bg-white border border-zinc-300 text-zinc-900 placeholder-zinc-400 text-sm focus:outline-none focus:border-amber-600 focus:ring-2 focus:ring-amber-500/20 transition">
+                                </div>
+                            </div>
+
+                            <div class="grid sm:grid-cols-3 gap-5">
+                                <div>
+                                    <label class="block text-xs font-bold uppercase tracking-wider text-zinc-700 mb-2" data-i18n="lbl_qty">Estimasi Kuantitas *</label>
+                                    <select id="buyer-qty" class="w-full px-4 py-3 rounded-xl bg-white border border-zinc-300 text-zinc-900 text-sm focus:outline-none focus:border-amber-600 focus:ring-2 focus:ring-amber-500/20 transition">
+                                        <option value="Kotak Sampel (2-5 kg via DHL)">Kotak Sampel (2–5 kg)</option>
+                                        <option value="1 x 20ft FCL (~18 Ton)">1 x 20ft FCL (~18 Ton)</option>
+                                        <option value="1 x 40ft HC (~26 Ton)">1 x 40ft HC (~26 Ton)</option>
+                                        <option value="2 - 5 Kontainer / Bulan">2 – 5 Kontainer / Bln</option>
+                                        <option value="5+ Kontainer / Bulan">5+ Kontainer / Bln</option>
+                                    </select>
+                                </div>
+                                <div>
+                                    <label class="block text-xs font-bold uppercase tracking-wider text-zinc-700 mb-2" data-i18n="lbl_country">Negara / Pelabuhan Tujuan *</label>
+                                    <input type="text" id="buyer-country" required placeholder="Contoh: UEA (Jebel Ali) / Jerman" 
+                                           class="w-full px-4 py-3 rounded-xl bg-white border border-zinc-300 text-zinc-900 placeholder-zinc-400 text-sm focus:outline-none focus:border-amber-600 focus:ring-2 focus:ring-amber-500/20 transition">
+                                </div>
+                                <div>
+                                    <label class="block text-xs font-bold uppercase tracking-wider text-zinc-700 mb-2" data-i18n="lbl_oem">Kebutuhan Kemasan OEM</label>
+                                    <select id="buyer-oem" class="w-full px-4 py-3 rounded-xl bg-white border border-zinc-300 text-zinc-900 text-sm focus:outline-none focus:border-amber-600 focus:ring-2 focus:ring-amber-500/20 transition">
+                                        <option value="OEM Private Label (Cetak Merek Sendiri)">OEM Private Label</option>
+                                        <option value="Master Box Polos (10kg/12kg)">Master Box Polos</option>
+                                        <option value="Merek Pabrik (Nusantara Ember)">Merek Pabrik</option>
+                                    </select>
+                                </div>
+                            </div>
+
+                            <div>
+                                <label class="block text-xs font-bold uppercase tracking-wider text-zinc-700 mb-2" data-i18n="lbl_notes">Catatan Teknis Tambahan / Incoterms (FOB / CIF)</label>
+                                <textarea id="buyer-notes" rows="3" placeholder="Tuliskan target kadar abu, kadar air, ukuran inner box, atau pelabuhan tujuan..." 
+                                          class="w-full px-4 py-3 rounded-xl bg-white border border-zinc-300 text-zinc-900 placeholder-zinc-400 text-sm focus:outline-none focus:border-amber-600 focus:ring-2 focus:ring-amber-500/20 transition"></textarea>
+                            </div>
+
+                            <!-- Error Alert Box (Replaces alert()) -->
+                            <div id="form-error" class="hidden p-4 rounded-xl bg-red-50 border border-red-200 text-red-700 text-xs flex items-center space-x-2">
+                                <i class="fa-solid fa-triangle-exclamation text-red-600"></i>
+                                <span id="form-error-text">Mohon lengkapi semua kolom wajib yang bertanda (*).</span>
+                            </div>
+
+                            <div class="flex flex-col sm:flex-row gap-3 pt-2">
+                                <button type="submit" class="flex-1 py-4 px-6 rounded-xl bg-amber-600 hover:bg-amber-700 text-white font-bold text-sm uppercase tracking-wider shadow-lg shadow-amber-600/20 transition flex items-center justify-center space-x-2">
+                                    <i class="fa-solid fa-paper-plane"></i>
+                                    <span data-i18n="btn_submit_rfq">Kirim Permintaan Penawaran (RFQ)</span>
+                                </button>
+                                <button type="button" onclick="sendRFQToWhatsApp()" class="py-4 px-6 rounded-xl bg-emerald-50 hover:bg-emerald-600 text-emerald-800 hover:text-white font-bold text-sm border border-emerald-300 hover:border-emerald-600 transition flex items-center justify-center space-x-2">
+                                    <i class="fa-brands fa-whatsapp text-lg"></i>
+                                    <span data-i18n="btn_send_wa">Kirim via WhatsApp</span>
+                                </button>
+                            </div>
+                        </form>
+
+                        <!-- Confirmation Modal / Message Box after submission -->
+                        <div id="rfq-success" class="hidden mt-6 p-6 rounded-2xl bg-emerald-50 border border-emerald-200 text-emerald-900">
+                            <div class="flex items-start space-x-4">
+                                <div class="w-10 h-10 rounded-full bg-emerald-600 text-white flex items-center justify-center shrink-0">
+                                    <i class="fa-solid fa-check text-xl"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold text-base text-emerald-950 mb-1" data-i18n="rfq_ok_title">Permintaan Penawaran Berhasil Dicatat!</h4>
+                                    <p class="text-xs text-emerald-800 leading-relaxed mb-3" id="rfq-summary-text"></p>
+                                    <button onclick="resetRFQForm()" class="text-xs font-bold text-amber-700 hover:underline" data-i18n="btn_reset_rfq">Kirim permintaan penawaran lainnya</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- 7. FOOTER -->
+    <footer class="bg-white border-t border-zinc-200 pt-16 pb-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10 pb-12 border-b border-zinc-200">
+                <!-- Col 1: Brand -->
+                <div>
+                    <a href="#home" class="flex items-center space-x-3 mb-4">
+                        <div class="w-9 h-9 rounded-xl bg-gradient-to-br from-amber-500 to-amber-700 flex items-center justify-center">
+                            <i class="fa-solid fa-fire text-white text-lg"></i>
+                        </div>
+                        <div>
+                            <span class="font-serif font-bold text-lg text-zinc-900 block leading-none">KELAPA</span>
+                            <span class="text-[10px] font-bold tracking-[0.25em] text-amber-600 uppercase block mt-1">Sejahtera Abadi</span>
+                        </div>
+                    </a>
+                    <p class="text-xs text-zinc-600 leading-relaxed mb-5" data-i18n="footer_about">
+                        Produsen dan eksportir terkemuka Indonesia untuk briket arang tempurung kelapa premium, briket BBQ, dan arang kayu keras berkelanjutan.
+                    </p>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="px-2.5 py-1 rounded-lg bg-stone-100 border border-zinc-200 text-[11px] font-semibold text-zinc-700">Sertifikat MSDS</span>
+                        <span class="px-2.5 py-1 rounded-lg bg-stone-100 border border-zinc-200 text-[11px] font-semibold text-zinc-700">Laporan SHT</span>
+                        <span class="px-2.5 py-1 rounded-lg bg-stone-100 border border-zinc-200 text-[11px] font-semibold text-zinc-700">SGS / COA</span>
+                    </div>
+                </div>
+
+                <!-- Col 2: Quick Links -->
+                <div>
+                    <h4 class="text-zinc-900 font-bold text-sm uppercase tracking-wider mb-4" data-i18n="footer_links">Navigasi Cepat</h4>
+                    <ul class="space-y-2.5 text-xs text-zinc-600">
+                        <li><a href="#home" class="hover:text-amber-600 transition" data-i18n="nav_home">Beranda</a></li>
+                        <li><a href="#about" class="hover:text-amber-600 transition" data-i18n="nav_about">Tentang Pabrik & Proses</a></li>
+                        <li><a href="#products" class="hover:text-amber-600 transition" data-i18n="nav_products">Katalog Produk</a></li>
+                        <li><a href="#specifications" class="hover:text-amber-600 transition" data-i18n="nav_specs">Matriks Spesifikasi Teknis</a></li>
+                        <li><a href="#logistics" class="hover:text-amber-600 transition" data-i18n="nav_logistics">Kapasitas Kontainer & OEM</a></li>
+                        <li><a href="#rfq" class="hover:text-amber-600 transition" data-i18n="nav_quote">Minta Penawaran</a></li>
+                    </ul>
+                </div>
+
+                <!-- Col 3: Products -->
+                <div>
+                    <h4 class="text-zinc-900 font-bold text-sm uppercase tracking-wider mb-4" data-i18n="footer_prods">Produk Ekspor</h4>
+                    <ul class="space-y-2.5 text-xs text-zinc-600">
+                        <li><a href="#products" class="hover:text-amber-600 transition">Briket Shisha Cube (25/26/27mm)</a></li>
+                        <li><a href="#products" class="hover:text-amber-600 transition">Arang Hookah Hexagonal & Flat</a></li>
+                        <li><a href="#products" class="hover:text-amber-600 transition">Briket Arang BBQ Bentuk Pillow</a></li>
+                        <li><a href="#products" class="hover:text-amber-600 transition">Arang Kayu Keras Asam & Halaban</a></li>
+                        <li><a href="#products" class="hover:text-amber-600 transition">Briket Serbuk Kayu Hexagonal</a></li>
+                    </ul>
+                </div>
+
+                <!-- Col 4: Contact -->
+                <div>
+                    <h4 class="text-zinc-900 font-bold text-sm uppercase tracking-wider mb-4" data-i18n="footer_contact">Kantor Ekspor Indonesia</h4>
+                    <ul class="space-y-3 text-xs text-zinc-600">
+                        <li class="flex items-start space-x-2.5">
+                            <i class="fa-solid fa-building text-amber-600 mt-0.5"></i>
+                            <span>CV Kelapa Sejahtera Abadi<br>Jl. Raya Industri No. 88, Sidoarjo, Jawa Timur, Indonesia</span>
+                        </li>
+                        <li class="flex items-center space-x-2.5">
+                            <i class="fa-solid fa-phone text-amber-600"></i>
+                            <span>+62 812-3456-7890 (Meja Ekspor)</span>
+                        </li>
+                        <li class="flex items-center space-x-2.5">
+                            <i class="fa-solid fa-envelope text-amber-600"></i>
+                            <span>export@nusantaraember.com</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="pt-8 flex flex-col sm:flex-row justify-between items-center text-xs text-zinc-500 gap-4">
+                <p>&copy; 2026 CV Kelapa Sejahtera Abadi. Hak Cipta Dilindungi Undang-Undang.</p>
+                <p>Mengekspor Energi Alami Indonesia ke Dunia <span class="text-amber-600 mx-1">&bull;</span> Timur Tengah &bull; Eropa &bull; Amerika &bull; Asia</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Interactive JavaScript for Language Switcher, Product Filter & RFQ Form -->
+    <script>
+        // 1. Bilingual Dictionary (ID Default & EN)
+        const translations = {
+            id: {
+                top_cert: "Eksportir Tersertifikasi SGS, MSDS & SHT",
+                top_port: "FOB Tanjung Perak (Surabaya) & Tanjung Priok (Jakarta)",
+                top_capacity: "Kapasitas Produksi 200+ Ton/Bulan",
+                nav_home: "Beranda",
+                nav_about: "Tentang Kami",
+                nav_products: "Produk",
+                nav_specs: "Spesifikasi & Mutu",
+                nav_logistics: "Ekspor & Logistik",
+                nav_quote: "Minta Penawaran",
+                hero_badge: "Pabrik Produsen Langsung & Eksportir Global",
+                hero_title: "Arang Premium Indonesia dengan Standar Performa Internasional",
+                hero_subtitle: "Memasok briket tempurung kelapa berkalori tinggi, briket BBQ, dan arang kayu keras alami untuk importir, lounge shisha, dan distributor horeca di Timur Tengah, Eropa, Amerika, dan Asia.",
+                hero_cta_quote: "Minta Penawaran / Sampel Gratis",
+                hero_cta_products: "Lihat Katalog Produk",
+                metric_1: "Kapasitas Produksi Bulanan",
+                metric_2: "Negara Tujuan Ekspor",
+                metric_3: "Biomassa Alami & Ramah Lingkungan",
+                metric_4: "Uji Lab & Sertifikat Ekspor",
+                about_badge_title: "Kebijakan Tanpa Penebangan Pohon",
+                about_badge_desc: "Briket kelapa kami diproduksi murni dari limbah tempurung kelapa tua pilihan dari Sulawesi & Jawa.",
+                about_eyebrow: "Tentang Kelapa Sejahtera Abadi",
+                about_title: "Lebih dari Komoditas—Penghidupan Petani, Pekerja & Mitra.",
+                about_p1: "Berbasis di Jawa Timur, Indonesia, Kelapa Sejahtera Abadi adalah produsen dan eksportir terkemuka briket arang densitas tinggi serta arang kayu keras berkelanjutan. Kami bermitra langsung dengan koperasi petani kelapa di Sulawesi, Sumatra, dan Jawa.",
+                about_p2: "Setiap batch melewati verifikasi laboratorium ketat—menguji kadar air, kadar abu, volatile matter, dan uji jatuh (drop test)—untuk menjamin pembakaran tanpa asap, tanpa bau, tanpa percikan api, dan durasi bara yang tahan lama.",
+                about_feat1_t: "100% Bahan Baku Murni",
+                about_feat1_d: "Tanpa bahan kimia tambahan, tanpa filler, dan bebas sulfur.",
+                about_feat2_t: "Kustom OEM / Private Label",
+                about_feat2_d: "Bentuk briket, inner box, dan master karton sesuai merek Anda.",
+                proc_eyebrow: "Alur Jaminan Kualitas",
+                proc_title: "5 Tahap Proses Manufaktur Presisi",
+                step1_t: "Karbonisasi",
+                step1_d: "Pirolisis terkontrol pada tempurung/kayu keras pilihan dalam tungku minim oksigen untuk fixed carbon tinggi.",
+                step2_t: "Penghancuran & Mixing",
+                step2_d: "Penggilingan mesh halus dan pencampuran homogen dengan perekat tapioka alami food-grade.",
+                step3_t: "Pencetakan & Ekstrusi",
+                step3_d: "Ekstrusi hidrolik tekanan tinggi menjadi bentuk Cube, Hexagonal, Flat, atau Pillow untuk kepadatan maksimal.",
+                step4_t: "Pengeringan Oven",
+                step4_d: "Dehidrasi oven industri selama 48 jam untuk menurunkan kadar air di bawah 6% agar tidak retak.",
+                step5_t: "QC & Pengemasan",
+                step5_d: "Uji jatuh, verifikasi kadar abu, tempering, dan pengemasan ekspor kedap kelembapan.",
+                prod_eyebrow: "Jajaran Produk Ekspor",
+                prod_title: "Varian Arang Berkualitas untuk Setiap Industri",
+                prod_subtitle: "Filter berdasarkan kategori untuk melihat spesifikasi teknis, dimensi standar, dan opsi kemasan OEM.",
+                filter_all: "Semua Produk",
+                filter_shisha: "Briket Shisha / Hookah",
+                filter_bbq: "Briket BBQ",
+                filter_hardwood: "Arang Kayu Keras (Lump)",
+                filter_sawdust: "Briket Serbuk Kayu",
+                p1_name: "Briket Tempurung Kelapa (Shisha)",
+                p1_shape: "Bentuk: Cube (25/26/27mm), Hexagonal, Flat",
+                p1_desc: "Abu putih sangat rendah, tanpa bau, dan bebas percikan api khusus untuk lounge shisha premium.",
+                p2_name: "Briket Arang BBQ",
+                p2_shape: "Bentuk: Pillow (Bantal), Hexagonal Berlubang",
+                p2_desc: "Radiasi panas tinggi dan stabil untuk restoran steakhouse, katering, dan kemasan ritel BBQ.",
+                p3_name: "Arang Kayu Keras (Lump Charcoal)",
+                p3_shape: "Jenis Kayu: Asam (Tamarind), Halaban, Bakau",
+                p3_desc: "Bongkahan kayu keras alami padat yang cepat menyala dengan aroma panggangan autentik.",
+                p4_name: "Briket Serbuk Kayu (Sawdust)",
+                p4_shape: "Bentuk: Batang Hexagonal Berlubang Tengah",
+                p4_desc: "Briket kayu padat tipe Binchotan ideal untuk Yakitori Jepang, Korean BBQ, dan panggangan Timur Tengah.",
+                spec_ash: "Kadar Abu:",
+                spec_moist: "Kadar Air:",
+                spec_cal: "Nilai Kalori:",
+                spec_burn: "Durasi Bakar:",
+                btn_inquire: "Tanyakan Produk",
+                spec_eyebrow: "Matriks Verifikasi Lab",
+                spec_title: "Perbandingan Spesifikasi Teknis",
+                th_param: "Parameter",
+                td_raw: "Bahan Baku",
+                td_ash: "Kadar Abu (Ash Content)",
+                td_moist: "Kadar Air (Moisture)",
+                td_cal: "Nilai Kalori",
+                log_eyebrow: "Pengiriman Global & Kemasan OEM",
+                log_title: "Opsi Kemasan & Kapasitas Muat Kontainer",
+                pack_title: "Kemasan OEM / Private Label",
+                pack_desc: "Kustomisasi penuh untuk pemilik merek ritel dan distributor dengan perlindungan anti-lembap:",
+                pack_li1: "Plastik Dalam + Inner Box Full-Color (1kg / 2kg / 5kg)",
+                pack_li2: "Master Karton 5-Ply Tahan Tekan (10kg / 12kg / 20kg)",
+                pack_li3: "Karung Woven PP / Kraft Paper (10kg / 15kg / 20kg) untuk BBQ & Lump",
+                c20_sub: "Ideal untuk pesanan komersial perdana dan distribusi regional.",
+                c40_sub: "Efisiensi volume maksimal untuk importir besar & distributor utama.",
+                c_briq: "Briket (Karton):",
+                c_lump: "Arang Kayu (Karung):",
+                c_lead: "Waktu Produksi:",
+                c20_doc: "Dilengkapi SHT (Self-Heating Test), MSDS, COA, COO & Bill of Lading.",
+                c40_doc: "Mendukung inspeksi pra-pengapalan SGS / Intertek / Sucofindo.",
+                rfq_eyebrow: "Meja Layanan Ekspor Langsung",
+                rfq_title: "Minta Penawaran Harga FOB / CIF atau Kotak Sampel",
+                rfq_desc: "Lengkapi formulir spesifikasi di samping untuk menerima Proforma Quotation resmi dalam 12 jam kerja. Butuh harga cepat atau pengiriman sampel via DHL? Hubungi Manajer Ekspor kami via WhatsApp.",
+                btn_wa_direct: "Chat Tim Ekspor via WhatsApp",
+                info_office: "Kantor Ekspor & Pabrik",
+                info_email: "Email Penjualan Ekspor",
+                info_pay: "Metode Pembayaran Ekspor",
+                lbl_name: "Nama Lengkap *",
+                lbl_company: "Nama Perusahaan *",
+                lbl_email: "Email Bisnis *",
+                lbl_phone: "Nomor WhatsApp / Telepon *",
+                lbl_product: "Jenis Produk *",
+                lbl_shape: "Spesifikasi Bentuk / Ukuran",
+                lbl_qty: "Estimasi Kuantitas *",
+                lbl_country: "Negara / Pelabuhan Tujuan *",
+                lbl_oem: "Kebutuhan Kemasan OEM",
+                lbl_notes: "Catatan Teknis Tambahan / Incoterms (FOB / CIF)",
+                btn_submit_rfq: "Kirim Permintaan Penawaran (RFQ)",
+                btn_send_wa: "Kirim via WhatsApp",
+                rfq_ok_title: "Permintaan Penawaran Berhasil Dicatat!",
+                btn_reset_rfq: "Kirim permintaan penawaran lainnya",
+                footer_about: "Produsen dan eksportir terkemuka Indonesia untuk briket arang tempurung kelapa premium, briket BBQ, dan arang kayu keras berkelanjutan.",
+                footer_links: "Navigasi Cepat",
+                footer_prods: "Produk Ekspor",
+                footer_contact: "Kantor Ekspor Indonesia"
+            },
+            en: {
+                top_cert: "SGS, MSDS & SHT Certified Exporter",
+                top_port: "FOB Tanjung Perak (Surabaya) & Tanjung Priok (Jakarta)",
+                top_capacity: "500+ MT Monthly Capacity",
+                nav_home: "Home",
+                nav_about: "About Us",
+                nav_products: "Products",
+                nav_specs: "Specs & Quality",
+                nav_logistics: "Export & Logistics",
+                nav_quote: "Request Quote",
+                hero_badge: "Direct Factory Manufacturer & Global Exporter",
+                hero_title: "Premium Indonesian Charcoal Engineered for Global Performance",
+                hero_subtitle: "Supplying high-calorific coconut shell briquettes, BBQ charcoal, and natural hardwood lump charcoal to wholesalers, shisha lounges, and hospitality distributors across the Middle East, Europe, USA, and Asia.",
+                hero_cta_quote: "Request a Quote / Free Sample",
+                hero_cta_products: "Explore Product Catalog",
+                metric_1: "Monthly Production Capacity",
+                metric_2: "Export Destination Countries",
+                metric_3: "Natural & Eco-Friendly Biomass",
+                metric_4: "Lab Tested & Export Certified",
+                about_badge_title: "Zero Tree-Cutting Policy",
+                about_badge_desc: "Our coconut briquettes are crafted strictly from upcycled mature coconut shells sourced from Sulawesi & Java.",
+                about_eyebrow: "About CV.Kelapa Sejahtera Abadi",
+                about_title: "More Than a Commodity—Sustaining Farmers, Workers & Partners.",
+                about_p1: "Headquartered in East Java, Indonesia, Kelapa Sejahtera Abadi is a premier manufacturer and exporter of high-density charcoal briquettes and sustainable hardwood lump charcoal. Leveraging Indonesia's abundant tropical biomass, we maintain direct partnerships with coconut farming cooperatives across Sulawesi, Sumatra, and Java.",
+                about_p2: "Every batch undergoes strict laboratory verification—testing moisture, ash content, volatile matter, and drop-test durability—ensuring odorless, smokeless, spark-free ignition and consistent burn times demanded by premium global brands.",
+                about_feat1_t: "100% Pure Raw Material",
+                about_feat1_d: "No chemical additives, no fillers, and zero sulfur.",
+                about_feat2_t: "Custom OEM / Private Label",
+                about_feat2_d: "Tailored briquette shapes, inner boxes, and master cartons.",
+                proc_eyebrow: "Quality Assurance Workflow",
+                proc_title: "5-Stage Precision Manufacturing Process",
+                step1_t: "Carbonization",
+                step1_d: "Controlled pyrolysis of selected mature shells/hardwood in low-oxygen kilns for high fixed carbon.",
+                step2_t: "Crushing & Mixing",
+                step2_d: "Fine mesh grinding and homogenous blending with natural food-grade tapioca binder.",
+                step3_t: "Molding & Extrusion",
+                step3_d: "High-pressure hydraulic extrusion into Cube, Hexagonal, Flat, or Pillow shapes for maximum density.",
+                step4_t: "Oven Drying",
+                step4_d: "48-hour industrial oven dehydration reducing moisture below 6% to prevent cracking.",
+                step5_t: "QC & Packaging",
+                step5_d: "Drop tests, ash verification, tempering, and moisture-sealed export packaging.",
+                prod_eyebrow: "Export Product Lineup",
+                prod_title: "Engineered Charcoal Grades for Every Industry",
+                prod_subtitle: "Filter by category to inspect technical metrics, standard dimensions, and custom OEM capabilities.",
+                filter_all: "All Products",
+                filter_shisha: "Shisha / Hookah Briquettes",
+                filter_bbq: "BBQ Briquettes",
+                filter_hardwood: "Hardwood Lump Charcoal",
+                filter_sawdust: "Sawdust Briquettes",
+                p1_name: "Coconut Shell Briquettes (Shisha)",
+                p1_shape: "Shapes: Cube (25/26/27mm), Hexagonal, Flat",
+                p1_desc: "Ultra-low white ash, zero odor, and spark-free ignition designed for premium hookah lounges.",
+                p2_name: "BBQ Charcoal Briquettes",
+                p2_shape: "Shapes: Pillow, Hexagonal Hollow",
+                p2_desc: "Steady high-heat radiation for commercial steakhouses, restaurants, and retail grilling bags.",
+                p3_name: "Hardwood Lump Charcoal",
+                p3_shape: "Species: Tamarind, Halaban, Mangrove",
+                p3_desc: "Dense, fast-lighting natural wood lumps delivering authentic smoky aroma and extreme searing heat.",
+                p4_name: "Sawdust Charcoal Briquettes",
+                p4_shape: "Shape: Hexagonal Log with Center Hole",
+                p4_desc: "High-density hardwood sawdust logs ideal for Japanese Yakitori, Korean BBQ, and Middle East grills.",
+                spec_ash: "Ash Content:",
+                spec_moist: "Moisture:",
+                spec_cal: "Calorific Value:",
+                spec_burn: "Burning Time:",
+                btn_inquire: "Inquire Product",
+                spec_eyebrow: "Lab Verification Matrix",
+                spec_title: "Technical Specifications Comparison",
+                th_param: "Parameter",
+                td_raw: "Raw Material",
+                td_ash: "Ash Content",
+                td_moist: "Moisture Level",
+                td_cal: "Calorific Value",
+                log_eyebrow: "Global Freight & OEM Packaging",
+                log_title: "Packaging Options & Container Loading Capacity",
+                pack_title: "OEM / Private Label Packaging",
+                pack_desc: "Full customization for retail brands and wholesale distributors with moisture-barrier protection:",
+                pack_li1: "Inner Plastic Bag + Full-Color Inner Box (1kg / 2kg / 5kg)",
+                pack_li2: "Heavy-Duty 5-Ply Master Carton (10kg / 12kg / 20kg)",
+                pack_li3: "PP Woven / Kraft Paper Bags (10kg / 15kg / 20kg) for BBQ & Lump",
+                c20_sub: "Ideal for initial commercial orders and regional distribution.",
+                c40_sub: "Maximum volume efficiency for bulk importers & master distributors.",
+                c_briq: "Briquettes (Boxed):",
+                c_lump: "Hardwood Lump (Bags):",
+                c_lead: "Lead Time:",
+                c20_doc: "Includes SHT (Self-Heating Test), MSDS, COA, COO & Bill of Lading.",
+                c40_doc: "Pre-shipment SGS / Intertek / Sucofindo inspection supported.",
+                rfq_eyebrow: "Direct Factory Desk",
+                rfq_title: "Request a FOB / CIF Quotation or Sample Box",
+                rfq_desc: "Complete the inquiry specification form to receive an official Proforma Quotation within 12 business hours. Need urgent pricing or DHL sample dispatch? Connect directly with our Export Manager via WhatsApp.",
+                btn_wa_direct: "Chat with WhatsApp Export Team",
+                info_office: "Export Office & Factory",
+                info_email: "Export Sales Inquiries",
+                info_pay: "Accepted Payment Terms",
+                lbl_name: "Full Name *",
+                lbl_company: "Company Name *",
+                lbl_email: "Business Email *",
+                lbl_phone: "WhatsApp / Phone *",
+                lbl_product: "Product Grade *",
+                lbl_shape: "Shape / Size Specification",
+                lbl_qty: "Estimated Volume *",
+                lbl_country: "Destination Country / Port *",
+                lbl_oem: "OEM Packaging",
+                lbl_notes: "Additional Technical Notes / Incoterms (FOB / CIF)",
+                btn_submit_rfq: "Submit Official RFQ",
+                btn_send_wa: "Send via WhatsApp",
+                rfq_ok_title: "Quotation Request Logged Successfully!",
+                btn_reset_rfq: "Submit another inquiry",
+                footer_about: "Leading Indonesian manufacturer and global exporter of premium coconut shell charcoal briquettes, BBQ briquettes, and sustainable hardwood lump charcoal.",
+                footer_links: "Quick Navigation",
+                footer_prods: "Export Grades",
+                footer_contact: "Indonesia Export Office"
+            }
+        };
+
+        let currentLang = 'id';
+
+        function setLanguage(lang) {
+            currentLang = lang;
+            document.documentElement.lang = lang;
+
+            // Update button active styles for Light Theme
+            const btnEn = document.getElementById('lang-en');
+            const btnId = document.getElementById('lang-id');
+
+            if (lang === 'en') {
+                btnEn.className = "px-2.5 py-1.5 rounded-lg bg-amber-600 text-white shadow-sm transition";
+                btnId.className = "px-2.5 py-1.5 rounded-lg text-zinc-600 hover:text-zinc-900 transition";
+            } else {
+                btnId.className = "px-2.5 py-1.5 rounded-lg bg-amber-600 text-white shadow-sm transition";
+                btnEn.className = "px-2.5 py-1.5 rounded-lg text-zinc-600 hover:text-zinc-900 transition";
+            }
+
+            // Apply translations to all elements with data-i18n
+            document.querySelectorAll('[data-i18n]').forEach(el => {
+                const key = el.getAttribute('data-i18n');
+                if (translations[lang] && translations[lang][key]) {
+                    el.textContent = translations[lang][key];
+                }
+            });
+        }
+
+        // 2. Mobile Menu Toggle
+        const mobileBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        mobileBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        document.querySelectorAll('.mobile-link').forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+            });
+        });
+
+        // 3. Interactive Product Category Filter
+        function filterProducts(category) {
+            const buttons = document.querySelectorAll('.filter-btn');
+            buttons.forEach(btn => {
+                if (btn.getAttribute('data-filter') === category) {
+                    btn.className = "filter-btn active px-5 py-2.5 rounded-xl text-xs sm:text-sm font-bold bg-amber-600 text-white shadow-sm transition";
+                } else {
+                    btn.className = "filter-btn px-5 py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-white text-zinc-700 border border-zinc-300 hover:border-amber-500 transition";
+                }
+            });
+
+            const cards = document.querySelectorAll('.product-card');
+            cards.forEach(card => {
+                if (category === 'all' || card.getAttribute('data-category') === category) {
+                    card.classList.remove('hidden');
+                } else {
+                    card.classList.add('hidden');
+                }
+            });
+        }
+
+        // 4. Pre-fill RFQ Form when clicking "Inquire Product"
+        function inquireProduct(productName) {
+            const selectEl = document.getElementById('buyer-product');
+            selectEl.value = productName;
+            document.getElementById('rfq').scrollIntoView({ behavior: 'smooth' });
+            selectEl.focus();
+        }
+
+        // 5. RFQ Form Validation & Submission Simulation
+        const rfqForm = document.getElementById('rfq-form');
+        const formError = document.getElementById('form-error');
+        const formErrorText = document.getElementById('form-error-text');
+        const rfqSuccess = document.getElementById('rfq-success');
+        const rfqSummaryText = document.getElementById('rfq-summary-text');
+
+        function validateRFQ() {
+            const name = document.getElementById('buyer-name').value.trim();
+            const company = document.getElementById('buyer-company').value.trim();
+            const email = document.getElementById('buyer-email').value.trim();
+            const phone = document.getElementById('buyer-phone').value.trim();
+            const country = document.getElementById('buyer-country').value.trim();
+
+            if (!name || !company || !email || !phone || !country) {
+                formErrorText.textContent = currentLang === 'en' 
+                    ? "Please complete all mandatory fields marked with (*)." 
+                    : "Mohon lengkapi semua kolom wajib yang bertanda (*).";
+                formError.classList.remove('hidden');
+                return false;
+            }
+
+            if (!email.includes('@') || !email.includes('.')) {
+                formErrorText.textContent = currentLang === 'en'
+                    ? "Please enter a valid business email address."
+                    : "Mohon masukkan alamat email bisnis yang valid.";
+                formError.classList.remove('hidden');
+                return false;
+            }
+
+            formError.classList.add('hidden');
+            return true;
+        }
+
+        rfqForm.addEventListener('submit', function(e) {
+            e.preventDefault();
+            if (!validateRFQ()) return;
+
+            const name = document.getElementById('buyer-name').value.trim();
+            const company = document.getElementById('buyer-company').value.trim();
+            const product = document.getElementById('buyer-product').value;
+            const qty = document.getElementById('buyer-qty').value;
+            const country = document.getElementById('buyer-country').value.trim();
+            const oem = document.getElementById('buyer-oem').value;
+
+            const refId = "NEG-" + Math.floor(100000 + Math.random() * 900000);
+            rfqSummaryText.innerHTML = currentLang === 'en'
+                ? `Reference ID: <strong>${refId}</strong>. Thank you, <strong>${name}</strong> (${company}). Our Export Team is preparing a FOB/CIF quotation for <strong>${qty}</strong> of <strong>${product}</strong> (${oem}) destined for <strong>${country}</strong>.`
+                : `ID Referensi: <strong>${refId}</strong>. Terima kasih, <strong>${name}</strong> (${company}). Tim Ekspor kami sedang menyiapkan penawaran FOB/CIF untuk <strong>${qty}</strong> produk <strong>${product}</strong> (${oem}) tujuan <strong>${country}</strong>.`;
+
+            rfqSuccess.classList.remove('hidden');
+            rfqSuccess.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+        });
+
+        function resetRFQForm() {
+            rfqForm.reset();
+            rfqSuccess.classList.add('hidden');
+            formError.classList.add('hidden');
+        }
+
+        // 6. Direct WhatsApp RFQ Formatter
+        function sendRFQToWhatsApp() {
+            const name = document.getElementById('buyer-name').value.trim() || "Calon Pembeli";
+            const company = document.getElementById('buyer-company').value.trim() || "-";
+            const product = document.getElementById('buyer-product').value;
+            const shape = document.getElementById('buyer-shape').value.trim() || "Standar";
+            const qty = document.getElementById('buyer-qty').value;
+            const country = document.getElementById('buyer-country').value.trim() || "-";
+            const oem = document.getElementById('buyer-oem').value;
+            const notes = document.getElementById('buyer-notes').value.trim() || "-";
+
+            const waMessage = `*PERMINTAAN PENAWARAN EKSPOR ARANG*%0A` +
+                `----------------------------%0A` +
+                `*Nama:* ${encodeURIComponent(name)}%0A` +
+                `*Perusahaan:* ${encodeURIComponent(company)}%0A` +
+                `*Produk:* ${encodeURIComponent(product)}%0A` +
+                `*Bentuk/Ukuran:* ${encodeURIComponent(shape)}%0A` +
+                `*Kuantitas:* ${encodeURIComponent(qty)}%0A` +
+                `*Tujuan:* ${encodeURIComponent(country)}%0A` +
+                `*Kemasan:* ${encodeURIComponent(oem)}%0A` +
+                `*Catatan:* ${encodeURIComponent(notes)}`;
+
+            window.open(`https://wa.me/6281234567890?text=${waMessage}`, '_blank', 'noopener,noreferrer');
+        }
+    </script>
+</body>
+</html>
